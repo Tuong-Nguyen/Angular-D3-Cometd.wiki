@@ -1,3 +1,4 @@
+* [Easing explorer](https://bl.ocks.org/mbostock/248bac3b8e354a9103c4)
 * [Easing checker](http://bl.ocks.org/hunzy/9929724)
 * [Transition easing](https://leanpub.com/d3-t-and-t-v4/read#leanpub-auto-transition-easing)
 * [D3 Ease API references](https://github.com/d3/d3-ease)
