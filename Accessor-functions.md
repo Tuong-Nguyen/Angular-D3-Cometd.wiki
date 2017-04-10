@@ -37,9 +37,9 @@ scope.episodes = [
 Ex: we config scatter's color by season number
  * In `html` file
 ```html
-<scatter data="episodes" color="color[d.season]" ...></scatter>
+<scatter data="episodes" color="color(d.season)" ...></scatter>
 ```
  * In `controller`
 ```javascript
- $scope.color = d3.schemeCategory10;
+ $scope.color = d3.scaleOrdinal(d3.schemeCategory10);
 ```
