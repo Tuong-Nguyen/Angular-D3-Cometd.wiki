@@ -1,7 +1,39 @@
 # Types
-## Session storage
+## Local storage (DOM storage)
+### What?
+* It's a strings only _key - value_ storage with a simplistic _synchronous_ API (i.e. blocking requests)
+* The localStorage object stores the data with **no expiration date**
+
 ### When use?
-> Designed for scenarios where the user is carrying out a **single transaction** or **multiple transactions** in **different windows** at the same time.
+* Designed for **smaller** amounts of data, storing **simple** session data.
+
+### Example
+Stores a user's name contains first name and last name
+```javascript
+// Store
+localStorage.setItem("firstname", "Will"); // or localStorage.firstname = "Will";
+localStorage.setItem("lastname", "Smith"); // or localStorage.lastname = "Smith";
+// Retrieve
+document.getElementById("firstname").innerHTML = localStorage.getItem("firstname"); // or localStorage.firstname
+document.getElementById("lastname").innerHTML = localStorage.getItem("lastname"); // or localStorage.lastname
+```
+
+### Deleting
+* Delete a key
+```javascript
+localStorage.remove('<key>');
+```
+* Clear all
+```javascript
+localStorage.clear();
+```
+
+## Session storage
+### What?
+* The same as local storage, it's a strings only _key - value_ storage, but it stores the data for **only one session**
+
+### When use?
+* Designed for scenarios where the user is carrying out a **single transaction** or **multiple transactions** in **different windows** at the same time.
 
 ### Example
 A user could be buying plane tickets in two different windows using the same site. If using cookies, this could potentially causing the user to buy two tickets for the same flight without really noticing.
@@ -17,9 +49,6 @@ A user could be buying plane tickets in two different windows using the same sit
 ```javascript
 if (sessionStorage.insurance) { ... }
 ```
-### Delete webstorage
+### Deleting
 The Session Storage Data would be deleted by the browsers immediately after the session gets terminated.
 
-## Local storage (DOM storage)
-### When use?
-> Designed for **smaller** amounts of data, storing **simple** session data, for example, a user's name, some request to actual database
