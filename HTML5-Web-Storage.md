@@ -1,4 +1,3 @@
-# Types
 ## Local storage (DOM storage)
 ### What?
 * It's a strings only _key - value_ storage with a simplistic _synchronous_ API (i.e. blocking requests)
