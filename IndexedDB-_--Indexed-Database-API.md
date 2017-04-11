@@ -47,3 +47,68 @@ if (!window.indexedDB) {
             }
          }
 ```
+## Adding the data
+```javascript
+   var request = db.transaction(["employee"], "readwrite")
+   .objectStore("employee")
+   .add({ id: "01", name: "prasad", age: 24, email: "prasad@tutorialspoint.com" });
+   
+   request.onsuccess = function(event) {
+      alert("Prasad has been added to your database.");
+   };
+   
+   request.onerror = function(event) {
+      alert("Unable to add data\r\nPrasad is already exist in your database! ");
+   }
+```
+
+## Retrieving data
+### Get a record
+```javascript
+            var request = db.transaction(["employee"])
+            .objectStore("employee")
+            .get("00-03");
+            
+            request.onerror = function(event) {
+               alert("Unable to retrieve daa from database!");
+            };
+            
+            request.onsuccess = function(event) {
+               // Do something with the request.result!
+               if(request.result) {
+                  alert("Name: " + request.result.name + ", Age: " + request.result.age + ", Email: " + request.result.email);
+               }
+               
+               else {
+                  alert("Kenny couldn't be found in your database!");
+               }
+            };
+```
+### Get all
+```javascript
+            var objectStore = db.transaction("employee").objectStore("employee");
+            
+            objectStore.openCursor().onsuccess = function(event) {
+               var cursor = event.target.result;
+               
+               if (cursor) {
+                  alert("Name for id " + cursor.key + " is " + cursor.value.name + ", Age: " + cursor.value.age + ", Email: " + cursor.value.email);
+                  cursor.continue();
+               }
+               
+               else {
+                  alert("No more entries!");
+               }
+            };
+```
+
+## Remove data
+```javascript
+            var request = db.transaction(["employee"], "readwrite")
+            .objectStore("employee")
+            .delete("00-03");
+            
+            request.onsuccess = function(event) {
+               alert("Kenny's entry has been removed from your database.");
+            };
+```
