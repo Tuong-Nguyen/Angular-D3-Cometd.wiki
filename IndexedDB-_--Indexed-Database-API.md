@@ -101,8 +101,31 @@ if (!window.indexedDB) {
                }
             };
 ```
+## Updating data
+```javascript
+var objectStore = db.transaction(["employee"], "readwrite").objectStore("employee");
+var request = objectStore.get("00-03");
+request.onerror = function(event) {
+  // Handle errors!
+};
+request.onsuccess = function(event) {
+  // Get the old value that we want to update
+  var data = event.target.result;
+  
+  // update the value(s) in the object that you want to change
+  data.age = 42;
 
-## Remove data
+  // Put this updated object back into the database.
+  var requestUpdate = objectStore.put(data);
+   requestUpdate.onerror = function(event) {
+     // Do something with the error
+   };
+   requestUpdate.onsuccess = function(event) {
+     // Success - the data is updated!
+   };
+};
+```
+## Removing data
 ```javascript
             var request = db.transaction(["employee"], "readwrite")
             .objectStore("employee")
