@@ -3,7 +3,7 @@
 * It's a strings only _key - value_ storage with a simplistic _synchronous_ API (i.e. blocking requests)
 * The localStorage object stores the data with **no expiration date**
 
-### When use?
+### Use cases
 * Designed for **smaller** amounts of data, storing **simple** session data.
 
 ### Example
@@ -31,7 +31,7 @@ localStorage.clear();
 ### What?
 * The same as local storage, it's a strings only _key - value_ storage, but it stores the data for **only one session**
 
-### When use?
+### Use cases
 * Designed for scenarios where the user is carrying out a **single transaction** or **multiple transactions** in **different windows** at the same time.
 
 ### Example
@@ -50,4 +50,3 @@ if (sessionStorage.insurance) { ... }
 ```
 ### Deleting
 The Session Storage Data would be deleted by the browsers immediately after the session gets terminated.
-
