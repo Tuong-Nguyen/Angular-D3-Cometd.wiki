@@ -38,6 +38,9 @@ if (!window.indexedDB) {
 ```
 * onupgradeneeded
 ```javascript
+         // This event handles the event whereby a new version of the database needs to be created
+         // Either one has not been created before, or a new version number has been submitted via the
+         // window.indexedDB.open line above
          request.onupgradeneeded = function(event) {
             var db = event.target.result;
             var objectStore = db.createObjectStore("employee", {keyPath: "id"});
@@ -135,3 +138,6 @@ request.onsuccess = function(event) {
                alert("Kenny's entry has been removed from your database.");
             };
 ```
+# References
+* https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Basic_Concepts_Behind_IndexedDB
+* https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
