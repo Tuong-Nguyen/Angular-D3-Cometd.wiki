@@ -163,6 +163,23 @@ request.onsuccess = function(event) {
                alert("Kenny's entry has been removed from your database.");
             };
 ```
+# IndexedDB's search limitations
+* There is the way
+   * IDBKeyRange.only() - exact match (case sensitive!)
+   * IDBKeyRange.bound() - Find all objects where key is within given range
+   * IDBKeyRange.upperBound() - Find all objects where key is lower than given key
+   * IDBKeyRange.lowerBound() - Find all objects where key is greater than given key
+
+* There is no way
+   * Case insensitive searh
+   * Find all objects where key is any of ("a", "b", "c" or "d") (SQL 'IN')
+   * Find keys that contains a given substring (SQL LIKE)
+   * Logical OR or AND
+   * Etc... ( the list could be long...)
+
+Makes some magic:
+https://www.codeproject.com/Articles/744986/How-to-do-some-magic-with-indexedDB
+
 # References
 * https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Basic_Concepts_Behind_IndexedDB
 * https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
