@@ -6,3 +6,5 @@
 
 Please refer below link to see the directive instruction.
 http://krispo.github.io/angular-nvd3/#/quickstart
+
+For beginner please focus to attributes and config.
