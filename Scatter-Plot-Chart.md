@@ -219,6 +219,8 @@ function plot(params){
 	});
 }
 ```
+##Code
+https://github.com/Tuong-Nguyen/Angular-D3-Cometd/tree/master/Scatter%20Plot%20Chart
 
 
 
