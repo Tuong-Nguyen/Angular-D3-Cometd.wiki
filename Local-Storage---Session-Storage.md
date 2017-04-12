@@ -50,3 +50,8 @@ if (sessionStorage.insurance) { ... }
 ```
 ### Deleting
 The Session Storage Data would be deleted by the browsers immediately after the session gets terminated.
+
+
+### Questions & Concerns
+- How local storage is managed for different sites?  
+- What are localStorage and sessionStorage assigned to?
