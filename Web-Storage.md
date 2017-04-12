@@ -1,2 +1,2 @@
-[Local Storage & Session Storage]()
-[IndexedDB]()
+[Local Storage & Session Storage](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Local-Storage---Session-Storage)  
+[IndexedDB](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/IndexedDB-_--Indexed-Database-API)  
