@@ -165,10 +165,10 @@ request.onsuccess = function(event) {
 ```
 # IndexedDB's search limitations
 * There is the way
-   * IDBKeyRange.only() - exact match (case sensitive!)
-   * IDBKeyRange.bound() - Find all objects where key is within given range
-   * IDBKeyRange.upperBound() - Find all objects where key is lower than given key
-   * IDBKeyRange.lowerBound() - Find all objects where key is greater than given key
+   * `IDBKeyRange.only()` - exact match (case sensitive!)
+   * `IDBKeyRange.bound()` - Find all objects where key is within given range
+   * `IDBKeyRange.upperBound()` - Find all objects where key is lower than given key
+   * `IDBKeyRange.lowerBound()` - Find all objects where key is greater than given key
 
 * There is no way
    * Case insensitive searh
@@ -178,7 +178,7 @@ request.onsuccess = function(event) {
    * Etc... ( the list could be long...)
 
 Makes some magic:
-https://www.codeproject.com/Articles/744986/How-to-do-some-magic-with-indexedDB
+* https://www.codeproject.com/Articles/744986/How-to-do-some-magic-with-indexedDB
 
 # References
 * https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Basic_Concepts_Behind_IndexedDB
