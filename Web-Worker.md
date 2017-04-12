@@ -6,7 +6,8 @@
 >Data is sent between workers and the main thread via a system of messages. Send data with postMessage() method and receive it by "onmessage" event handler.
 
 # 2. browser support
-## [check here!](http://caniuse.com/#search=worker)
+
+[wanna more? check here!](http://caniuse.com/#search=worker)
 
 Check browser support the worker:
 
