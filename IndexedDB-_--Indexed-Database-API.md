@@ -4,6 +4,10 @@
 * An indexing system optimizes access to stored objects
 * IndexedDB API is mostly _asynchronous_
 
+# Supported browsers
+![Supported browsers](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/indexeddb_supported_browsers.JPG)
+http://caniuse.com/#feat=indexeddb
+
 # Use cases
 * Designed to work with significantly larger amounts of data.
 * Can be used for browser implemented functions, such as bookmarks, as well as web applications, such as email.
