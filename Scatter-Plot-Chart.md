@@ -11,7 +11,7 @@ that display the rating about each kind of donuts with customer ages.
 * When user hovers to a circle, all circles of the donuts are highlight and the information of the selected circle is displayed on the top of the chart.
 
 ## Steps for creating the chart
-1. Initialize the canvas/svg for drawing the chart.
+1. [Initialize the canvas/svg for drawing the chart](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Scatter-Plot-Chart#init-canvassvg).
 1. Configure the scales for specified the position of data in the canvas.
 1. Draw axis (x and y)
 1. Draw the grid lines (using ticks of the axis)
