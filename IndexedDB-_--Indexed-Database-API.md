@@ -80,6 +80,11 @@ if (!window.indexedDB) {
       alert("Unable to add data\r\nPrasad is already exist in your database! ");
    }
 ```
+### `transaction`
+* An atomic set of data-access and data-modification operations on a particular database.
+* Any reading or changing of data in the database must happen in a transaction
+* The [scopes](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Basic_Concepts_Behind_IndexedDB#scope) of _read-only_ transactions **can overlap** and execute at the same time.
+* The scopes of _writing_ transactions **cannot overlap**
 
 ## Retrieving data
 ### Get a record
