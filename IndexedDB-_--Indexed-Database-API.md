@@ -25,6 +25,10 @@ if (!window.indexedDB) {
 ```javascript
    var request = window.indexedDB.open("newDatabase", 1);
 ```
+* The `open()` function returns an `IDBOpenDBRequest` object with a result (success, error, upgradeneed) that you handle as an event
+* The result for the `open()` function is an instance of an `IDBDatabase`
+* The second parameter is version of the database
+
 ### `request`'s events
 * onerror
 ```javascript
