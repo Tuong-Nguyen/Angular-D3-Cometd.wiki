@@ -60,6 +60,7 @@ if (!window.indexedDB) {
             }
          }
 ```
+* 
    * `keyPath`: defines where the browser should extract the key from in the object store or index. A valid key path can include one of the following: an empty string, a JavaScript identifier, or multiple JavaScript identifiers separated by periods or an array containing any of those. It cannot include spaces.
 
 ## Adding the data
