@@ -13,9 +13,9 @@ that display the rating about each kind of donuts with customer ages.
 ## Steps for creating the chart
 1. [Initialize the canvas/svg for drawing the chart](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Scatter-Plot-Chart#init-canvassvg).
 1. Configure the scales for specified the position of data in the canvas.
-1. Draw axis (x and y)
-1. Draw the grid lines (using ticks of the axis)
-1. Add circles for data into the Canvas
+1. [Draw axis (x and y) and their labels](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Scatter-Plot-Chart#draw-axis-gridlines)
+1. [Draw the grid lines (using ticks of the axis)](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Scatter-Plot-Chart#draw-axis-gridlines)
+1. [Add circles for data into the Canvas](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Scatter-Plot-Chart#bind-data-to-chart) 
 1. Move the circles to correct positions and radius of circles
 1. Set colors for circles base on its types
 1. Add events to circle for highlighting circles of the same donut and display information of the circle on top of the chart when hover on the circle.
@@ -49,22 +49,27 @@ var chart = svg.append("g")
 
 You must config scales for axis x,y  to let d3 known how resizing data will be fit pre-defined SVG Coordinate space.
 ```javascript
+// Scale for coloring circles of each donut type
 var colorScale = d3.scaleOrdinal(d3.schemeCategory10);
+
+// Scale for x axis
 var x = d3.scaleLinear()
 		.domain(d3.extent(data,function(d){
 			return d.age;
 		}))
 		.range([0, width]);
+// Scale for y axis: from Height -> 0
 var y = d3.scaleLinear()
 		.domain([1,5])
 		.range([height,0]);
 ```
 
-## Draw Axis/ GridLines
+## Draw Axis and Grid Lines
 
-Declare axis x/y variables
+**Draw Axis**
 
 ```javascript
+// Declare axis x/y variables
 var xAxis = d3.axisBottom()
 			.scale(x)
 			.tickValues(tickValues);
@@ -73,14 +78,13 @@ var yAxis = d3.axisLeft()
 			.scale(y)
 			.ticks(5)
 			.tickSize(20)
-			.tickFormat(function(d){
-				
-                // Format the content of each tick
-                return d.toFixed(1);
+			.tickFormat(function(d){				
+                            // Format the content of each tick
+                            return d.toFixed(1);
 			});
 ```
 
-Declare x/y gridlines
+**Draw grid lines**
 ```javascript
 var xGridlines = d3.axisBottom()
 					.scale(x)
