@@ -1,9 +1,13 @@
 ## Intro
 The chart show the result of customer survey conducted by fictional donut company
-that display the rating about each kind of donut based with customer ages.
+that display the rating about each kind of donuts with customer ages.
 
-![](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/AnhDuong/chart_image.png)
+![](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/AnhDuong/chart_image.png)  
 
+* y axis shows the rate.
+* x axis shows the age.
+* Each donut has its own color.
+* The size of the circle shows the number of people in that age who do the survey.
 
 Below is the detail about how to create Scatter Plot Chart.
 
