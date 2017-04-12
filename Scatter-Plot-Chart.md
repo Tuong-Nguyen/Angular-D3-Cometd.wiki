@@ -8,6 +8,17 @@ that display the rating about each kind of donuts with customer ages.
 * x axis shows the age.
 * Each donut has its own color.
 * The size of the circle shows the number of people in that age who do the survey.
+* When user hovers to a circle, all circles of the donuts are highlight and the information of the selected circle is displayed on the top of the chart.
+
+## Steps for creating the chart
+1. Initialize the canvas/svg for drawing the chart.
+1. Configure the scales for specified the position of data in the canvas.
+1. Draw axis (x and y)
+1. Draw the grid lines (using ticks of the axis)
+1. Add circles for data into the Canvas
+1. Move the circles to correct positions and radius of circles
+1. Set colors for circles base on its types
+1. Add events to circle for highlighting circles of the same donut and display information of the circle on top of the chart when hover on the circle.
 
 Below is the detail about how to create Scatter Plot Chart.
 
