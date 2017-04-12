@@ -28,8 +28,8 @@ if (!window.indexedDB) {
 * The `open()` function returns an `IDBOpenDBRequest` object with a result (success, error, upgradeneed) that you handle as an event
 * The result for the `open()` function is an instance of an `IDBDatabase`
 * The second parameter is version of the database.
- * If the database doesn't already exist, it is created by the `open()` operation, then an `onupgradeneeded` event is triggered and we create the database schema in the handler for this event.
- * If the database does exist but we are specifying an upgraded version number, an `onupgradeneeded` event is triggered straight away, allowing you to provide an updated schema in its handler.
+   * If the database doesn't already exist, it is created by the `open()` operation, then an `onupgradeneeded` event is triggered and we create the database schema in the handler for this event.
+   * If the database does exist but we are specifying an upgraded version number, an `onupgradeneeded` event is triggered straight away, allowing you to provide an updated schema in its handler.
 
 ### `request`'s events
 * onerror
