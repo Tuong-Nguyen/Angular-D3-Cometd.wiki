@@ -17,3 +17,20 @@ Display value in component in template:
   
 })
 ```
+
+## Communication between Component and Parent-component
+### Input - @Input() decorator
+* Declare an input property in the component
+
+```typescript
+export class EventThumbnail {
+  @Input() public event: any;
+}
+```
+* Parent-component passes data to component
+
+```html
+<event-thumbnail [event]="parent-field"></event-thumbnail>
+```
+
+### Output
