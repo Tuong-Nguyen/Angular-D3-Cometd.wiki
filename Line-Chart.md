@@ -4,6 +4,12 @@ A line chart showing the number of donut sold in a day.
 
 ![Line Chart](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/Line%20Chart/LineChart.PNG)
 
+**This chart includes:**
+* 2 axis - x and y
+* Data points
+* A line which connects data points
+* An area below the line.
+
 ## Steps
 
 **Preparation**  
