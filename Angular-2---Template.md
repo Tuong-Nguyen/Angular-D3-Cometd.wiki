@@ -33,7 +33,37 @@ Hide/Show the div depending on event.hidden property
 ```
 ### ngSwitch
 
+```html
+<div *ngFor="let event of events" class="well hoverwell thumbnail" [ngSwitch]="event.format">
+    <h2>{{event.name}}</h2>
+    <span class="label label-warning" *ngSwitchCase="In-Person">In-Person</span>
+    <span class="label label-warning" *ngSwitchCase="Online">Online</span>
+    <span class="label label-warning" *ngSwitchDefault>TBD</span>
+</div>
+```
+
 ### class binding [class.green] ngClass
+
+* Add in-persion css class if event.format = 'InPerson'
+* Add online css class if event.format = 'Online'
+* Add tbd css class if event.format is not defined
+
+```html
+<h2 [ngClass]="{'in-person': event.format === 'InPerson', online: event.format === 'Online', tbd: event.format == undefined }">{{event.name}}</h2>
+```
+
+```html
+<h2 [class.in-person]="event.format === 'InPerson'" [class.online]="event.format === 'Online'" [class.tbd]="event.format == undefined">{{event.name}}</h2>
+```
 
 ### ngStyle
 
+* Add color green if event.format = 'InPerson'
+* Add color red class if event.format = 'Online'
+* Add color #aaa class if event.format is not defined
+
+```html
+<h2 [ngStyle]="{'color': event.format==='Online'?'red':event.format==='InPerson'?'green':'#aaa'}">{{event.name}}</h2>
+
+<h2 [style.color]="event.format==='Online' ? 'red' : event.format==='InPerson' ? 'green' : '#aaa'">{{event.name}}</h2>
+```
