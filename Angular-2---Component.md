@@ -54,3 +54,13 @@ export class EventThumbnail {
 ```html
 <event-thumbnail [event]="event" (eventClick)="handler($event)"></event-thumbnail>
 ```
+
+### Template variable
+Child component is identified with a template variable. This variable can be used for accessing public properties and methods of child component but in template code only
+
+```html
+<!-- Specified variable for event-thumbnail component -->
+<event-thumbnail #thumbnail [event]="event" (eventClick)="hello($event)"></event-thumbnail>
+  <h3>{{thumbnail.property}}</h3> <!-- Access component property -->
+<button class="btn btn-primary" (click)="thumbnail.methodFoo()">Log me some foo</button> <!-- Call component method -->
+```
