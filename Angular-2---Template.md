@@ -42,7 +42,7 @@ Hide/Show the div depending on event.hidden property
 </div>
 ```
 
-### class binding [class.green] ngClass
+### Class binding - ngClass
 
 * Add in-persion css class if event.format = 'InPerson'
 * Add online css class if event.format = 'Online'
@@ -56,7 +56,7 @@ Hide/Show the div depending on event.hidden property
 <h2 [class.in-person]="event.format === 'InPerson'" [class.online]="event.format === 'Online'" [class.tbd]="event.format == undefined">{{event.name}}</h2>
 ```
 
-### ngStyle
+### Style binding - ngStyle
 
 * Add color green if event.format = 'InPerson'
 * Add color red class if event.format = 'Online'
