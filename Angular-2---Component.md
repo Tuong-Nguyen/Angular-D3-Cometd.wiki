@@ -52,5 +52,5 @@ export class EventThumbnail {
 * Parent component: set function to event ($event: convention)
 
 ```html
-<event-thumbnail [event]="event" (eventClick)="hello($event)"></event-thumbnail>
+<event-thumbnail [event]="event" (eventClick)="handler($event)"></event-thumbnail>
 ```
