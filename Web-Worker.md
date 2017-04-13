@@ -107,7 +107,7 @@ worker.terminate();
     
   }
 ```
->With web worker, you can see the animated progress bar in the page. Web worker run algorithm bubble sort in another thread so you cant see lagging or crash in browser.
+>With web worker, you can see the animated progress bar in the page. Web worker run algorithm bubble sort in another thread so you can't see lagging or crash in a browser.
 
 >in **worker.js** file:
 ```javascript
@@ -235,7 +235,10 @@ this.addEventListener('connect', function (e) {
 
 >**Note: ** To force stop Shared worker, choose shared worker in `chrome://inspect` and click `terminate`
 
+## 3.3 functions and classes available to Web Workers
+* You can check properties, method, and APIsavailable on Web Worker here. https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Functions_and_classes_available_to_workers
+
 # 4. how to run demo 
 * I use http-server of nodejs
 * Install `nodejs` (You can download it at https://nodejs.org). Install `http-server` by command `npm install -g http-server`
-* Go to folder demo worker, use command `http-server` to start server. Generally, server is available on `localhost:8080`
+* Go to folder demo worker, use command `http-server` to start the server. Generally, server is available on `localhost:8080`
