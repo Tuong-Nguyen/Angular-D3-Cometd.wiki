@@ -18,8 +18,11 @@ Display value in component in template:
 })
 ```
 
-## Communication between Component and Parent-component
-### Input - @Input() decorator
+## Communication between Components: Parent - Child
+### Pass data from Parent component to Child component
+
+**Input - @Input() decorator**
+
 * Declare an input property in the component
 
 ```typescript
@@ -33,4 +36,21 @@ export class EventThumbnail {
 <event-thumbnail [event]="parent-field"></event-thumbnail>
 ```
 
-### Output
+### Send data from Child Component to Parent Component
+**@Output() decorator**
+
+* Declare an output property (EventEmitter) - send event to Parent component by calling emit method and passing data
+
+```typescript
+  @Output() public eventClick = new EventEmitter();
+
+  public handleClickMe() {
+    this.eventClick.emit("data");
+  }
+```
+
+* Parent component: set function to event ($event: convention)
+
+```html
+<event-thumbnail [event]="event" (eventClick)="hello($event)"></event-thumbnail>
+```
