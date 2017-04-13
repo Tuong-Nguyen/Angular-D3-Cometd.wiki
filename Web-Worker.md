@@ -46,6 +46,107 @@ worker.terminate();
 ```
 
 * ### demonstration
+>in **index.html** file:
+
+```javascript
+//Check browser support
+  if (typeof(Worker)==="undefined") {
+     alert("Ops, your browser doesn't support HTML5 Web Worker! Please choose another modern browser and try again.");
+  }
+```
+
+```javascript
+//Without web worker
+  function nonWebWorker() {
+    preStart();
+    var a = [];
+
+    for (var i = 500000; i >= 0; i--) {
+      a.push(i);
+    };
+
+    function bubbleSort(a)
+    {
+      var swapped;
+      do {
+        swapped = false;
+        for (var i=0; i < a.length-1; i++) {
+          if (a[i] > a[i+1]) {
+            var temp = a[i];
+            a[i] = a[i+1];
+            a[i+1] = temp;
+            swapped = true;
+          }
+        }
+      } while (swapped);
+    }
+
+    var start = new Date().getTime();
+    bubbleSort(a);
+    var end = new Date().getTime();
+    var time = end - start;
+    //Render progress bar
+    afterStop(time);
+  }
+```
+>Without web worker, your browser maybe able to sort, your browser won't render anything until sorting ends,and you can't see the animated progress bar in the page.
+
+```javascript
+//With web worker
+  function withWebWorker() {
+    preStart();
+    //Initial // Dedicated Worker
+    var worker = new Worker("worker.js");
+    //Send data with postMessage() method
+    worker.postMessage("start");
+    //Receive data with onmessage event handler
+    worker.onmessage = function(e) {
+      //Render progress bar
+      afterStop(e.data);
+    };
+    
+  }
+```
+>With web worker, you can see the animated progress bar in the page. Web worker run algorithm bubble sort in another thread so you cant see lagging or crash in browser.
+
+>in **worker.js** file:
+```javascript
+//Receive data
+onmessage = function(e){
+  if ( e.data === "start" ) {
+    var array = [];
+
+    //Initial
+    for (var i = 50000000; i >= 0; i--) {
+      array.push(i);
+    };
+    //Bubble sort the array
+    function bubbleSort(array)
+    {
+      var swapped;
+      do {
+        swapped = false;
+        for (var i=0; i < array.length-1; i++) {
+          if (array[i] > array[i+1]) {
+            var temp = array[i];
+            array[i] = array[i+1];
+            array[i+1] = temp;
+            swapped = true;
+          }
+        }
+      } while (swapped);
+    }
+    //Calculate time
+    var start = new Date().getTime();
+    bubbleSort(array);
+    var end = new Date().getTime();
+    var time = end - start;
+
+    //Send data
+    postMessage(time);
+  }
+};
+```
 
 ## 3.2 shared worker
 
