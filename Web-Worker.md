@@ -231,6 +231,10 @@ this.addEventListener('connect', function (e) {
     }, 500);
 });
 ```
+>**Note: ** To view Shared Worker, use `chrome://inspect`, choose Shared workers section.
+
+>**Note: ** To force stop Shared worker, choose shared worker in `chrome://inspect` and click `terminate`
+
 # 4. how to run demo 
 * I use http-server of nodejs
 * Install `nodejs` (You can download it at https://nodejs.org). Install `http-server` by command `npm install -g http-server`
