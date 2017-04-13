@@ -54,4 +54,6 @@ The Session Storage Data would be deleted by the browsers immediately after the 
 
 ### Questions & Concerns
 - How local storage is managed for different sites?  
+ -> Local storage is per origin (per **domain** and **protocol**). All pages, from one origin, can store and access the same data.
 - What are localStorage and sessionStorage assigned to?
+ -> It's global variables. They are `window.localStorage` and `window.sessionStorage`
