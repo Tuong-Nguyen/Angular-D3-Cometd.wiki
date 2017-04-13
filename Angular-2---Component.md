@@ -8,12 +8,15 @@ Display value in component in template:
 ## Component decorator
 * selector: element name
 * templateUrl: html view
+* styles: css stylesheet applied to the component - It is applied to the component only. (note: /deep/ can be used for applying css to child components)
 
 ```typescript
 @Component({
   selector: "events-list",
   templateUrl: "app\events\events-list.component.html",
-  styles:
+  styles:[`
+    .block: {display:inline-block}
+  `]
   
 })
 ```
