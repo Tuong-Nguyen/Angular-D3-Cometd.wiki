@@ -73,4 +73,64 @@ worker.port.terminate();
 ```
 
 * ### demonstration
-N/A
+>in **index.html** file:
+
+```javascript
+<!DOCTYPE html>
+<html>
+	<head>
+
+	</head>
+	<body>
+		<h1>Hello Web Workers!</h1>
+		<script>
+			//Initial SharedWorker
+			let worker = new SharedWorker('worker.js');
+			//Start worker
+			//With dedicated it work start implicit
+			//With shared worker, u need to start worker explicit 
+			worker.port.start();
+
+			//Receive data
+			worker.port.addEventListener('message', function (e) {
+				console.log(e.data);
+			});
+			
+		</script>
+	</body>
+</html>
+```
+
+>in **worker.js** file:
+
+```javascript
+let ports = [],
+    i = 0;
+
+this.addEventListener('connect', function (e) {
+    let port = e.ports[0];
+    ports.push(port);
+    //Start port 
+
+    //When using the start() method to open the port connection, 
+    // it needs to be called from both the parent thread and the worker thread 
+    // if two-way communication is needed.
+    port.start();
+
+    setInterval(function () {
+        i++;
+        ports.forEach(function (port) {
+            //Send data back
+            port.postMessage('Sending Message ' + i);
+        });
+
+        // if (i == 10) {
+        //     this.close();
+        // }
+    }, 500);
+});
+```
+# 4. how to run demo 
+* I use http-server of nodejs
+* Install `nodejs` (You can download it at https://nodejs.org). Install `http-server` by command `npm install -g http-server`
+* Go to folder demo worker, use command `http-server` to start server. Generally, server is available on `localhost:8080`
