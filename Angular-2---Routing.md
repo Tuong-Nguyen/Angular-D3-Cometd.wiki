@@ -41,4 +41,16 @@ export const appRoutes: Routes = [
 ```html
 <base href="/">
 ```
+### Accessing route's parameter
+
+Component can access route's parameter using ActivatedRoute instance which is injected through constructor
+
+```typescript
+// for route
+  {path: "events/:id", component: EventDetailsComponent}
+
+// id parameter can be accessed as:
+  id = this.route.snapshot.params["id"];
+```
+
 
