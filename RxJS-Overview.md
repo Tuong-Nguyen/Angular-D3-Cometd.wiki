@@ -30,6 +30,15 @@ Connects `observer` and `observable`
 * [Alphabetical List of Observable Operators](http://reactivex.io/documentation/operators.html#alphabetical)
 * [RxJS operators](http://reactivex.io/documentation/operators.html)
 
+## Scheduler
+Allowing us introduce *multithreading* into our cascade of `Observable` operators, so we can instruct the operators(or particular Observables) to operate on particular `Schedulers`
+
+### ` ObserveOn` operator
+### `SubscribeOn` operator
+![Scheduler](http://reactivex.io/documentation/operators/images/schedulers.png)
+
+Ref: http://reactivex.io/documentation/scheduler.html
+
 # Marble diagram
 All RxJS documentation accompanies its explanations with `marble diagram`, so we need to know it's legends
 
