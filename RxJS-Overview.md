@@ -17,3 +17,7 @@ An object or a function that emits sequences of data over time.
 
 ## Subscriber
 Connects `observer` and `observable`
+
+## Operator
+* `Operators` are functions that can transform the stream data between the moments when the `Observable` sent them and the function `subscribe()` received them.
+* Each operator is a function that takes an `Observable` as an argument, transforms it and returns another `Observable`
