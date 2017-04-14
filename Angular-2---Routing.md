@@ -100,3 +100,15 @@ export class EventRouteActivator implements CanActivate {
 ```
 
 Route's **CanDeactivate** property is used for not allowing user to move out of the route.
+
+```typescript
+// Service implements CanActivate interface for guarding the route
+export class EventRouteDeactivator implements CanDeactivate<Component> {
+  constructor(private eventService: EventService, private router:Router) {}
+
+  public canDeactivate(component: Component, route: ActivatedRouteSnapshot, state: RouterStateSnapshot):
+    Observable<boolean> | Promise<boolean> | boolean {
+     return true;
+  }
+}
+```
