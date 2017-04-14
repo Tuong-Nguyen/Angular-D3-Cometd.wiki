@@ -1,0 +1,1 @@
+Angular Routing allows partial of the page is loaded instead of the whole page.
