@@ -53,4 +53,11 @@ Component can access route's parameter using ActivatedRoute instance which is in
   id = this.route.snapshot.params["id"];
 ```
 
+### Link to route
 
+routerLink can be used for linking an element to a route.
+
+```html
+<div [routerLink]="['/events', event.id]" class="well hoverwell thumbnail">
+</div>
+```
