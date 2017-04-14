@@ -183,3 +183,9 @@ Makes some magic:
 # References
 * https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Basic_Concepts_Behind_IndexedDB
 * https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
+
+# Conclusion
+What we can talk about IndexedDB are:
+* Asynchronous
+* Transactions
+* NoSQL
