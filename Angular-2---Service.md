@@ -23,14 +23,15 @@ export class EventService {
 * Inject the service into the component
 
 ```typescript
-export class EventsListComponent {
+export class EventsListComponent implements OnInit {
+  public events: any[];
   // EventService is injected through constructor
   constructor(private eventList: EventService) {
 
   }
-
-  public getEvents() {
-    return this.eventList.getEvents();
+  // OnInit method is called when the component is initialized.
+  public ngOnInit() {
+    this.events = this.eventList.getEvents();
   }
 }
 ```
