@@ -5,8 +5,8 @@
 ## Observable
 An object or a function that emits sequences of data over time.
 ### Type
-* **Hot observables** are pushing even when we are not subscribed to them (e.g, UI events)
-* **Cold observables** start pushing only when we subscribe. They start over if we subscribe again.
+* **Hot observables** begin emitting items as soon as it is created, and so any observer who later subscribes to that Observable may start observing the sequence somewhere in the middle. (ex: watch livestream)
+* **Cold observables** waits until an observer subscribes to it before it begins to emit items, and so such an observer is guaranteed to see the whole sequence from the beginning. (ex: watch video)
    * Cold observables usually refer to arrays or single values that have been converted to be used within RxJS.
 
 ## Observer
