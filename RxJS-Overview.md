@@ -33,8 +33,15 @@ Connects `observer` and `observable`
 ## Scheduler
 Allowing us introduce *multithreading* into our cascade of `Observable` operators, so we can instruct the operators(or particular Observables) to operate on particular `Schedulers`
 
-### ` ObserveOn` operator
+### `ObserveOn` operator
+* The `ObserveOn` operator specifies a different `Scheduler` that a `Observable` will use to send notifications to its observers.
+* Affects the thread that the Observable will use below where that operator appears.
+* Can be called multiple times at various points during the chain of Observable operators in order to changes on which thread certain of those operators operate.
+
 ### `SubscribeOn` operator
+* The `SubscribeOn` operator changes this behavior by specifying a different `Scheduler` on which the `Observable` should operate.
+* The `SubscribeOn` operator designates which thread the `Observable` will begin operating on, no matter at what point in the chain of operators that operator is called.
+
 ![Scheduler](http://reactivex.io/documentation/operators/images/schedulers.png)
 
 Ref: http://reactivex.io/documentation/scheduler.html
