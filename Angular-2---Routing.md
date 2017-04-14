@@ -77,3 +77,24 @@ export class CreateEventComponent {
   }
 }
 ```
+
+### Guarding route
+
+Route's canActivate property can be used for Guarding the route. It can be set to a service (ex: EventRouteActivator) which implement CanActivate interface.
+
+```typescript
+// Service implements CanActivate interface for guarding the route
+export class EventRouteActivator implements CanActivate {
+  constructor(private eventService: EventService, private router:Router) {}
+
+  public canActivate(route: ActivatedRouteSnapshot, state: RouterStateSnapshot):
+    Observable<boolean> | Promise<boolean> | boolean {
+
+    let eventExist = !!this.eventService.getEvent(route.params["id"]);
+    if(!eventExist){
+      this.router.navigate(["/404"]);
+    }
+    return eventExist;
+  }
+}
+```
