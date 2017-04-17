@@ -27,8 +27,8 @@ Connects `observer` and `observable`
 
 ![Filter marble diagram](https://yakovfain.files.wordpress.com/2017/04/marble.png?w=760&h=353)
 ### Read more
-* [Alphabetical List of Observable Operators](http://reactivex.io/documentation/operators.html#alphabetical)
-* [RxJS operators](http://reactivex.io/documentation/operators.html)
+* [A Decision Tree of Observable Operators](http://reactivex.io/documentation/operators.html#tree)
+* [Operators By Category](http://reactivex.io/documentation/operators.html#categorized)
 
 ## Scheduler
 Allowing us introduce *multithreading* into our cascade of `Observable` operators, so we can instruct the operators(or particular Observables) to operate on particular `Schedulers`
