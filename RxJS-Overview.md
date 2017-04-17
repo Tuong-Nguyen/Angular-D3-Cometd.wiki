@@ -39,7 +39,7 @@ Allowing us introduce *multithreading* into our cascade of `Observable` operator
 * Can be called multiple times at various points during the chain of Observable operators in order to changes on which thread certain of those operators operate.
 
 ### `SubscribeOn` operator
-* The `SubscribeOn` operator changes this behavior by specifying a different `Scheduler` on which the `Observable` should operate.
+* By default, `Observable` and the chain of operators wil do its work and notify its observer on the same thread which `Subscribe` method is called. The `SubscribeOn` operator changes this behavior by specifying a different `Scheduler` on which the `Observable` should operate.
 * The `SubscribeOn` operator designates which thread the `Observable` will begin operating on, no matter at what point in the chain of operators that operator is called.
 
 ![Scheduler](http://reactivex.io/documentation/operators/images/schedulers.png)
