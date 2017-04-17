@@ -17,15 +17,15 @@
 ## Deploy Kafka server
  * Step 1: Download the code
 
-Download the 0.10.2.0 release and un-tar it.
+  Download the 0.10.2.0 release and un-tar it.
 
-`> tar -xzf kafka_2.11-0.10.2.0.tgz
-> cd kafka_2.11-0.10.2.0`
-Step 2: Start the server
+   > tar -xzf kafka_2.11-0.10.2.0.tgz`
+   > cd kafka_2.11-0.10.2.0`
+ * Step 2: Start the server
 
-Kafka uses ZooKeeper so you need to first start a ZooKeeper server if you don't already have one. You can use the convenience script packaged with kafka to get a quick-and-dirty single-node ZooKeeper instance.
+   Kafka uses ZooKeeper so you need to first start a ZooKeeper server if you don't already have one. You can use the convenience script packaged with kafka to get a quick-and-dirty single-node ZooKeeper instance.
 
-> bin/zookeeper-server-start.sh config/zookeeper.properties
+  > bin/zookeeper-server-start.sh config/zookeeper.properties'
 [2013-04-22 15:01:37,495] INFO Reading configuration from: config/zookeeper.properties (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
 ...
 Now start the Kafka server:
