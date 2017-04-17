@@ -77,3 +77,7 @@
   If you have each of the above commands running in a different terminal then you should now be able to type messages into the producer terminal and see them appear in the consumer terminal.
 
   All of the command line tools have additional options; running the command with no arguments will display usage information documenting them in more detail.
+
+# References
+* https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04
+* https://kafka.apache.org/quickstart
