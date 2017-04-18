@@ -44,7 +44,7 @@
 
    Let's create a topic named "test" with a single partition and only one replica:
 
-   > bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test
+   > bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test  
    We can now see that topic if we run the list topic command:
 
    > bin/kafka-topics.sh --list --zookeeper localhost:2181
@@ -60,7 +60,8 @@
 
    Run the producer and then type a few messages into the console to send to the server.
 
-   > bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test
+   > bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test  
+
   ```javascript
     This is a message
     This is another message
@@ -69,7 +70,8 @@
 
    Kafka also has a command line consumer that will dump out messages to standard output.
 
-   > bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
+   > bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning  
+
 ```javascript
    This is a message
    This is another message
