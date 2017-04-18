@@ -34,6 +34,7 @@
    Now start the Kafka server:
 
    > bin/kafka-server-start.sh config/server.properties
+
 ```javascript
    [2013-04-22 15:01:47,028] INFO Verifying properties (kafka.utils.VerifiableProperties)
    [2013-04-22 15:01:47,051] INFO Property socket.send.buffer.bytes is overridden to 1048576 
@@ -44,7 +45,8 @@
 
    Let's create a topic named "test" with a single partition and only one replica:
 
-   > bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test  
+   > bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test 
+ 
    We can now see that topic if we run the list topic command:
 
    > bin/kafka-topics.sh --list --zookeeper localhost:2181
