@@ -28,3 +28,6 @@ Decides whether or not to resubscribe to and mirror the source `observable` by p
 ## main.ts
 * `renderMovies`: render movies object to html elements
 * Transform emitting item from `load` observable to `click` observable
+
+# Source code
+https://github.com/Tuong-Nguyen/Angular-D3-Cometd/tree/master/RxJSDemo
