@@ -39,8 +39,6 @@ The message has some information:
 
 ![Apache Kafka System](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Apache%20Kafka%20system.PNG)
 
-![Messaging System](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Messaging%20System.PNG)
-
 ## Topic Partition
 
 A topic can be split into partitions. Each partition is handled by a broker (A broker can handle multiple partitions). Messages sent to this topic will be distributed in the partitions.
