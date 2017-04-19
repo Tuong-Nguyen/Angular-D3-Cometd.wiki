@@ -14,8 +14,59 @@ Broker - Zookeeper
 
 Topic - Partition - Replication
 
-Index
+Offset
+
++ append-only
++ order by time
++ immutable
 
 Producer
 
+```java
+Properties props = new Properties();
+props.put(“bootstrap.servers”, “BROKER-1:9092, BROKER-2:9093”);
+props.put(“key.serializer”, “org.apache.kafka.common.serialization.StringSerializer”);
+props.put(“value.serializer”, “org.apache.kafka.common.serialization.StringSerializer”);
+
+public class KafkaProducerApp {
+public static void main(String[] args){
+Properties props = new Properties();
+props.put(“bootstrap.servers”, “BROKER-1:9092, BROKER-2:9093”);
+props.put(“key.serializer”, “org.apache.kafka.common.serialization.StringSerializer”);
+props.put(“value.serializer”, “org.apache.kafka.common.serialization.StringSerializer”);
+KafkaProducer myProducer = new KafkaProducer(props);
+}
+}
+```
 Consumer - Consumer Group
+
+```java
+Properties props = new Properties();
+props.put(“bootstrap.servers”, “BROKER-1:9092, BROKER-2:9093”);
+props.put(“key.deserializer”, “org.apache.kafka.common.serialization.StringDeserializer”);
+props.put(“value.deserializer”, “org.apache.kafka.common.serialization.StringDeserializer”);
+
+public class KafkaConsumerApp {
+public static void main(String[] args){
+Properties props = new Properties();
+props.put(“bootstrap.servers”, “BROKER-1:9092, BROKER-2:9093”);
+props.put(“key.deserializer”, “org.apache.kafka.common.serialization.StringDeserializer”);
+props.put(“value.deserializer”, “org.apache.kafka.common.serialization.StringDeserializer”);
+KafkaConsumer myConsumer = new KafkaConsumer(props);
+}
+}
+
+
+// Set the topic subscription or partition assignments:
+myConsumer.subscribe(topics);
+myConsumer.assign(partitions);
+try {
+while (true) {
+ConsumerRecords<String, String> records = myConsumer.poll(100);
+// Your processing logic goes here...
+}
+finally {
+myConsumer.close();
+}
+}
+```
