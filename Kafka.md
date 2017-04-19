@@ -7,8 +7,8 @@ This image shows data architecture of LinkedIn Company which uses Kafka as commu
 ## Producer - Consumer - Topic
 
 **Producer**: Application which sends messages to Kafka system.  
-**Consumer**: Application which receives messages from Kafka system.
-**Topic**: Message are categorized in Topic. Producer will send messages to a Topic and Consumer will receive them from the same topic.
+**Consumer**: Application which receives messages from Kafka system.  
+**Topic**: Message are categorized in Topic. Producer will send messages to a Topic and Consumer will receive them from the same topic.  
 
 ![Kafka Messaging system](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Kafka%20messaging%20system.PNG)
 
@@ -23,9 +23,19 @@ Topic will store messages with following characteristics:
 
 In the picture, the message 3 contains incorrect information. Producer must send message 6 as corrective information. It cannot update message 3 with correct information.
 
+### Message information
+
+The message has some information:
+* Timestamp  
+* ID: Message ID used by consumer for specified the offset  
+* Data: message content in binary data.  
+
 ![Message](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Message.PNG)
 
-Broker - Zookeeper
+## Broker - Zookeeper
+
+**Broker**: Kafka server which consumer and producer connect for sending and receiving messages.
+**Zookeeper**: Server for managing brokers for scalability.
 
 ![Apache Kafka System](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Apache%20Kafka%20system.PNG)
 
