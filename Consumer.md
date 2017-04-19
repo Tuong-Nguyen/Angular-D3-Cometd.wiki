@@ -78,7 +78,7 @@ This can be done:
 * Automatically (enable.auto.commit = true): after a timeout (5 seconds).  
 * Manually: commitSync() or commitAsync()
 
-#### Consumer Group
+## Consumer Group
 
 Group ID is used by consumer to specify its group.
 
