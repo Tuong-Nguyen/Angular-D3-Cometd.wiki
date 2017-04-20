@@ -31,7 +31,7 @@ Broker listens on port 9092 (default). We can check by using telnet to connect t
 
 Start a producer application and send message to _broker_ on a topic
 
-`bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test`
+`bin/kafka-console-producer.sh --broker-list localhost:9092 --topic my_topic`
 
 Send message by typing a sentence with Enter.
 
