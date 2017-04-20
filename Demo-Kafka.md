@@ -23,19 +23,33 @@ Broker listens on port 9092 (default). We can check by using telnet to connect t
 
 `bin/kafka-topics.sh --list --zookeeper localhost:2181`
 
-### Consumer
+* Delete Topic
 
-Start a consumer application and send message to _broker_ on a topic
+`bin/kafka-topics.sh --delete --zookeeper localhost:2181 --topic test`
+
+### Producer
+
+Start a producer application and send message to _broker_ on a topic
 
 `bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test`
 
 Send message by typing a sentence with Enter.
 
+```
+This is a message
+This is another message
+```
+### Consumer
+
+Start a consumer application for receiving messages of a topic
+
+`bin/kafka-console-consumer.sh --bootstrap-server localhost:9093 --topic my_topic --from-beginning`
+
 ## Server information
 
-IP: 11.11.254.102
-User: ubuntu
-User key file: [https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/System%20Information/dc2dev.ppk](dc2dev.ppk)
+IP: 11.11.254.102  
+User: ubuntu  
+User key file: [dc2dev.ppk](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/System%20Information/dc2dev.ppk)  
 
 ## Setup
 
