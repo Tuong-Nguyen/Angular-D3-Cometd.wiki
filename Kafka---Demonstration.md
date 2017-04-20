@@ -43,7 +43,7 @@ This is another message
 
 Start a consumer application for receiving messages of a topic
 
-`bin/kafka-console-consumer.sh --bootstrap-server localhost:9093 --topic my_topic --from-beginning`
+`bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic my_topic --from-beginning`
 
 Consumer will poll the broker and display message.
 
