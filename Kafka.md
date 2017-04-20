@@ -5,6 +5,7 @@
 
 ## Demo
 [Kafka Demonstration](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Kafka---Demonstration)
+[Confluent Demonstration](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Confluent-Demonstration)
 
 ## Tools
 [Kafka Browser](http://www.kafkatool.com): view messages and consumer offsets on Kafka brokers.
