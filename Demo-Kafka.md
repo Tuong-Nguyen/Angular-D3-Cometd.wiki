@@ -1,0 +1,44 @@
+## Start the server
+
+* Zookeeper:  
+
+`bin/zookeeper-server-start.sh config/zookeeper.properties`  
+
+Zookeeper is listening on port 2181 (default). We can check by using telnet to connect to that service.
+
+* Broker:  
+
+`bin/kafka-server-start.sh config/server.properties`
+
+Broker listens on port 9092 (default). We can check by using telnet to connect to that service.
+
+## Demo
+
+### Topic
+* Create a Topic on _Zookeeper_
+
+`bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test`
+
+* List Topics in on _Zookeeper_
+
+`bin/kafka-topics.sh --list --zookeeper localhost:2181`
+
+### Consumer
+
+Start a consumer application and send message to _broker_ on a topic
+
+`bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test`
+
+Send message by typing a sentence with Enter.
+
+## Server information
+
+IP: 11.11.254.102
+User: ubuntu
+User key file: [https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/System%20Information/dc2dev.ppk](dc2dev.ppk)
+
+## Setup
+
+* Install telnet client on Windows 10  
+
+`dism /online /Enable-Feature /FeatureName:TelnetClient`
