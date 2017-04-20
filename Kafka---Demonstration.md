@@ -62,7 +62,7 @@ User key file: [dc2dev.ppk](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/bl
 ## Additional Tools
 
 * **Telnet**:
-* Install telnet client on Windows 10  
+- Install telnet client on Windows 10  
 
 `dism /online /Enable-Feature /FeatureName:TelnetClient`
 
