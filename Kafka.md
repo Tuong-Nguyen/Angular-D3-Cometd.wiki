@@ -3,4 +3,5 @@
 [Producer](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Producer)  
 [Consumer](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Consumer)  
 
-
+## Demo
+[Demo Kafka](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Demo-Kafka)
