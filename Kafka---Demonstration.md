@@ -17,7 +17,7 @@ Broker listens on port 9092 (default). We can check by using telnet to connect t
 ### Topic
 * Create a Topic on _Zookeeper_
 
-`bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test`
+`bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic my_topic`
 
 * List Topics in on _Zookeeper_
 
@@ -25,7 +25,7 @@ Broker listens on port 9092 (default). We can check by using telnet to connect t
 
 * Delete Topic
 
-`bin/kafka-topics.sh --delete --zookeeper localhost:2181 --topic test`
+`bin/kafka-topics.sh --delete --zookeeper localhost:2181 --topic my_topic`
 
 ### Producer
 
