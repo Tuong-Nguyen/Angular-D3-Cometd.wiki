@@ -45,6 +45,8 @@ Start a consumer application for receiving messages of a topic
 
 `bin/kafka-console-consumer.sh --bootstrap-server localhost:9093 --topic my_topic --from-beginning`
 
+Consumer will poll the broker and display message.
+
 ## Server information
 
 IP: 11.11.254.102  
