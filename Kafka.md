@@ -22,3 +22,6 @@ User key file: [dc2dev.ppk](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/bl
 
 * Kafka installation location: `/home/ubuntu/kafka_2.11-0.10.2.0`  
 * Confluent installation location: `/home/ubuntu/confluent-3.0.0`  
+    - Kafka port: 9092
+    - Zookeeper port: 2181
+    - REST Proxy: 8082
