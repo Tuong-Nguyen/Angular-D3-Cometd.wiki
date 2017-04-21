@@ -19,9 +19,9 @@ https://oss.sonatype.org/content/repositories/releases/io/swagger/swagger-codege
 ```cmd
 java -jar swagger-codegen-cli-2.2.1.jar generate -i petstore.json -o javascript -l javascript
 ```
-   * `-i petstore.json`: swagger document specification input file
-   * `-o javascript`: output code will be placed in `javascript` folder
-   * `-l javascript`: parsing language
+        * `-i petstore.json`: swagger document specification input file
+        * `-o javascript`: output code will be placed in `javascript` folder
+        * `-l javascript`: parsing language
 
 # Examples
 ## Generate JavaScript for Petstore API:
@@ -31,20 +31,20 @@ PetStore API is an Restful API which provides api for managing pets, store inven
 Download sample document specification [Petstore](http://petstore.swagger.io/v2/swagger.json) file 
 
 * Generate javascript code for Petstore API:
-- Copy to the same folder with `swagger-codegen-cli-x.x.x.jar`  
-- Open `cmd`, go to the folder, run command  
+        - Copy to the same folder with `swagger-codegen-cli-x.x.x.jar`  
+        - Open `cmd`, go to the folder, run command  
 
 ```cmd
 java -jar swagger-codegen-cli-2.2.1.jar generate -i petstore.json -o javascript -l javascript
 ```
 
 * Use the generated code on the page:
-- Go to generated code folder, ex: `D:\Swagger\javascript\`
-- Download [superagent](https://cdnjs.cloudflare.com/ajax/libs/superagent/3.5.2/superagent.js) library, place it on current folder.
-- Create `index.html` file
-   * Include `require.js` from https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.3/require.js
-   * **require** `index.js`
-   * Call `findPetsByStatus` method from `PetApi`
+        - Go to generated code folder, ex: `D:\Swagger\javascript\`
+        - Download [superagent](https://cdnjs.cloudflare.com/ajax/libs/superagent/3.5.2/superagent.js) library, place it on current folder.
+        - Create `index.html` file
+                * Include `require.js` from https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.3/require.js
+                * **require** `index.js`
+                * Call `findPetsByStatus` method from `PetApi`
 
 ```html
 <!DOCTYPE html>
