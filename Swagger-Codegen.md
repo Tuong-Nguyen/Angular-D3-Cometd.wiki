@@ -38,10 +38,10 @@ Download sample document specification [Petstore](http://petstore.swagger.io/v2/
 java -jar swagger-codegen-cli-2.2.1.jar generate -i petstore.json -o javascript -l javascript
 ```
 
-* Use the generated code on the page:
+* Use the generated code on the page:  
         - Go to generated code folder, ex: `D:\Swagger\javascript\`  
         - Download [superagent](https://cdnjs.cloudflare.com/ajax/libs/superagent/3.5.2/superagent.js) library, place it on current folder.  
-        - Create `index.html` file
+        - Create `index.html` file  
                 * Include `require.js` from https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.3/require.js  
                 * **require** `index.js`  
                 * Call `findPetsByStatus` method from `PetApi`  
