@@ -14,7 +14,7 @@ This image shows data architecture of LinkedIn Company which uses Kafka as commu
 
 ## Messages in a Topic
 
-![Messages stored in a Topic](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/Kafka/Offset.PNG)
+![Messages stored in a Topic](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Offset.PNG)
 
 Topic will store messages with following characteristics:
 * append-only (ie: cannot insert into the queue)
