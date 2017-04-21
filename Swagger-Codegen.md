@@ -1,12 +1,14 @@
+# Description
+
 # Installation
 ## Prerequisites
 Java, version 7 or higher
 
 ## Steps
-* Download appropriate version (should be latest) from Maven 
+* Download appropriate version (should be latest) from Maven  
 https://oss.sonatype.org/content/repositories/releases/io/swagger/swagger-codegen-cli/
-* Download sample document specification [Petstore](http://petstore.swagger.io/v2/swagger.json) file and copy to the same folder with `swagger-codegen-cli-x.x.x.jar`
-* Open `cmd`, go to the folder, run command
+
+* Command:  
 ```cmd
 java -jar swagger-codegen-cli-2.2.1.jar generate -i petstore.json -o javascript -l javascript
 ```
@@ -14,7 +16,15 @@ java -jar swagger-codegen-cli-2.2.1.jar generate -i petstore.json -o javascript 
    * `-o javascript`: output code will be placed in `javascript` folder
    * `-l javascript`: parsing language
 
-# Usage
+# Examples
+## Generate JavaScript for Petstore API:
+
+* Download sample document specification [Petstore](http://petstore.swagger.io/v2/swagger.json) file and copy to the same folder with `swagger-codegen-cli-x.x.x.jar`
+* Open `cmd`, go to the folder, run command
+```cmd
+java -jar swagger-codegen-cli-2.2.1.jar generate -i petstore.json -o javascript -l javascript
+```
+
 * Go to generated code folder, ex: `D:\Swagger\javascript\`
 * Download [superagent](https://cdnjs.cloudflare.com/ajax/libs/superagent/3.5.2/superagent.js) library, place it on current folder.
 * Create `index.html` file
