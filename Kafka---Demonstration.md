@@ -47,18 +47,6 @@ Start a consumer application for receiving messages of a topic
 
 Consumer will poll the broker and display message.
 
-## Server information
-
-
-* IP: 11.11.254.102  
-
-* SSH Information  
-
-User: ubuntu  
-User key file: [dc2dev.ppk](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/System%20Information/dc2dev.ppk)  
-
-* Kafka installation location: `/home/ubuntu/kafka_2.11-0.10.2.0`
-
 ## Additional Tools
 
 * **Telnet**:
