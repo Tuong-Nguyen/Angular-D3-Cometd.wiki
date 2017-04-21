@@ -43,11 +43,11 @@ The message has some information:
 
 A topic can be split into partitions. Each partition is handled by a broker (A broker can handle multiple partitions). Messages sent to this topic will be distributed in the partitions.
 
-![Partition](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/Kafka/Partition.PNG)
+![Partition](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Partition.PNG)
 
 How messages are distributed into Partions is discussed later.
 
-![Topic with multiple Partitions](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/Kafka/Producer%20-%20Topic%20with%20multiple%20Partitions.PNG)
+![Topic with multiple Partitions](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Producer%20-%20Topic%20with%20multiple%20Partitions.PNG)
 
 Each broker manages a partition.
 
@@ -55,4 +55,4 @@ Each broker manages a partition.
 
 Topic can be configured to be replicated in multiple Brokers. This increases the availability.
 
-![Topic Replication](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/Kafka/Producer%20-%20Topic%20with%20Replicate.PNG)
+![Topic Replication](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/angular2/wiki_images/Kafka/Producer%20-%20Topic%20with%20Replicate.PNG)
