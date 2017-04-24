@@ -116,12 +116,12 @@ definitions:
 ## Output **javascript** `src` code
 
 /api  
-   TopicApi.js (topic _tags_)  
-     - `getTopics` method (determined by _operationId_)  
-     - `getTopicMetadata`   
+       TopicApi.js (topic _tags_)  
+       * `getTopics` method (determined by _operationId_)  
+       * `getTopicMetadata`   
 /model  
-   Topic.js (defined in _definitions_)  
-   Partition.js  
+       Topic.js (defined in _definitions_)  
+       Partition.js  
 ApiClient.js  
 index.html  
 index.js  
