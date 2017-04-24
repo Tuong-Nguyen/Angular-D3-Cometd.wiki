@@ -18,7 +18,11 @@ Ex: If the API place in root of host
 basePath: /
 ```
 * `schemes`: The transfer protocol of the API. Values MUST be from the list: "http", "https", "ws", "wss". 
-* `paths`: **Required**. The available paths and operations for the API.
+* `paths`: **Required**. The available paths and operations for the API. Each path can be defined methods:
+   * `get`
+   * `post`
+   * `delete`
+   * `put`
 * `definitions`: An object to hold data types produced and consumed by operations.
 * `tags`: A list of tags used by the specification with additional metadata.
 
@@ -105,4 +109,16 @@ definitions:
         type: integer
         description: Broker ID of the leader for this partition
 ```
-
+## Output **javascript** `src` code
+```
+/api
+   TopicApi.js (topic `tags`)
+     - `getTopics` method (determined by `operationId`)
+     - `getTopicMetadata` 
+/model
+   Topic.js (defined in `definitions`)
+   Partition.js
+ApiClient.js
+index.html
+index.js
+```
