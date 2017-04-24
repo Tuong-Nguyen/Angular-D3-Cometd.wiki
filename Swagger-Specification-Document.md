@@ -116,11 +116,11 @@ definitions:
 ## Output **javascript** `src` code
 
 /api  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TopicApi.js (topic _tags_)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* `getTopics` method (determined by _operationId_)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TopicApi.js (topic **tags**)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* `getTopics` method (determined by **operationId**)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* `getTopicMetadata`   
 /model  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Topic.js (defined in _definitions_)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Topic.js (defined in **definitions**)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Partition.js  
 ApiClient.js  
 index.html  
