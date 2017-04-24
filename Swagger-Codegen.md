@@ -5,7 +5,7 @@ The Swagger Codegen is an open source code-generator to build server stubs and c
 * Server Stubs: (need to check again) server side code for the API (this is just stub: ie: there is no logic in it but returning default values) - php ...
 * Documentation of the API.
 
-**Excellent point**: We are focus on the main task; ie: creating the API. Boiler plate code are generated.
+**Excellent point**: We are focus on the main task; ie: creating the API. Boiler plate code are generated. Test cases are also generated in a template. This is a very good starting point for writing tests.
 
 # Installation
 ## Prerequisites
