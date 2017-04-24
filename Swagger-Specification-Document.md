@@ -122,6 +122,7 @@ definitions:
 /model  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Topic.js (defined in **definitions**)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Partition.js  
+/test (_templated test cases for the api and model_)
 ApiClient.js  
 index.html  
 index.js  
