@@ -114,15 +114,14 @@ definitions:
         description: Broker ID of the leader for this partition
 ```
 ## Output **javascript** `src` code
-```
+
 /api
-   TopicApi.js (topic **tags**)
-     - `getTopics` method (determined by `operationId`)
+   TopicApi.js (topic _tags_)
+     - `getTopics` method (determined by _operationId_)
      - `getTopicMetadata` 
 /model
-   Topic.js (defined in **definitions**)
+   Topic.js (defined in _definitions_)
    Partition.js
 ApiClient.js
 index.html
 index.js
-```
