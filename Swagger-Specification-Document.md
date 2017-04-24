@@ -28,6 +28,10 @@ basePath: /
 
 Read more: http://swagger.io/specification/#swaggerObject
 
+# Editor
+http://editor.swagger.io/#!/
+> We can test by send request directly through output of the Swagger specification on editor
+
 # Sample Specification:
 ```yaml
 swagger: '2.0'
