@@ -125,3 +125,11 @@ definitions:
 ApiClient.js  
 index.html  
 index.js  
+
+## Commands
+
+* Code location:
+`OceanaAnalytics\Angular-D3-Cometd\Oceanalytics\Confluent Kafka REST Proxy`  
+
+* Generate JavaScript files:  
+`../../Tools/swagger-codegen-cli-2.2.2.jar generate -i kafka_rest_proxy.yaml -o javascript -l javascript`  
