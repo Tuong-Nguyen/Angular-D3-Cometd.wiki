@@ -127,7 +127,7 @@ ApiClient.js
 index.html  
 index.js  
 
-Notes: Test folder contain template test cases as a starting point for testing the API.
+**Notes**: Test folder contain template test cases as a starting point for testing the API.
 
 ## Commands
 
