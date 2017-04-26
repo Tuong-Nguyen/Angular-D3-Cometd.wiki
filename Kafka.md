@@ -3,6 +3,9 @@
 [Producer](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Producer)  
 [Consumer](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Consumer)  
 
+## Confluent Kafka REST Proxy
+[Confluent-REST-API](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Confluent-REST-API)
+
 ## Demo
 [Kafka Demonstration](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Kafka---Demonstration)  
 [Confluent Demonstration](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Confluent-Demonstration)  
