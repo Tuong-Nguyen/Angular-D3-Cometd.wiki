@@ -136,3 +136,9 @@ index.js
 
 * Generate JavaScript files:  
 `../../Tools/swagger-codegen-cli-2.2.2.jar generate -i kafka_rest_proxy.yaml -o javascript -l javascript`  
+
+* Generate JavaScript for angular files:  
+`../../Tools/swagger-codegen-cli-2.2.2.jar generate -i kafka_rest_proxy.yaml -o angular-l javascript-closure-angular`  
+
+* Generate Typescript angular2 files:  
+`../../Tools/swagger-codegen-cli-2.2.2.jar generate -i kafka_rest_proxy.yaml -o typescript -l typescript-angular2`  
