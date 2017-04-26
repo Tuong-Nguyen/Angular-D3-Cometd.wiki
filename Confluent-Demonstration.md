@@ -5,10 +5,10 @@ This is similar to [Kafka Demonstration](https://github.com/Tuong-Nguyen/Angular
 ## Start/Stop the server
 
 * Single shell for starting 4 services (Zookeeper - Kafka - Schema - Rest Proxy):  
-`.bin\confluent-zookeeper-kafka-schema-rest-start.sh`
+`.bin\confluent-zookeeper-kafka-schema-rest-start`
 
 * Stop services:  
-`.bin\confluent-zookeeper-kafka-schema-rest-stop.sh`
+`.bin\confluent-zookeeper-kafka-schema-rest-stop`
 
 * Zookeeper  
 
