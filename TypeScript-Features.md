@@ -1,3 +1,8 @@
+## Introduction
+
+TypeScript is **superset** of JavaScript.
+TypeScript can be compiled into JavaScript.
+
 ## Features
 
 ![TypeScript Feature](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/typescript/TypeScript%20Features.PNG)
