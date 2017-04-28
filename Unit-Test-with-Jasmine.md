@@ -1,5 +1,5 @@
 Jasmine is the testing framework used by Angular team. Therefore, it would be good to use it for testing our Angular project.
-
+### Jasmine
 #### Structure
 
 describe  
@@ -46,3 +46,31 @@ expect(actual).toBe(matcher);
 
 * Default timeout = 5 seconds
 * Done
+
+## Setup Jasmine
+
+### Server (Node)
+
+**Install**  
+
+```
+npm install jasmine --save
+```
+
+**Create configuration file**
+
+```
+"node_modules/.bin/jasmine" init
+```
+
+**Run**
+
+Add a task test into package.json
+
+```json
+"scripts": {
+    "test": "jasmine"
+  }
+```
+
+Run the tests with command: `npm test`
