@@ -102,14 +102,8 @@ When there is only 1 item for exporting, we can use default export. When importi
 ```
 
 ### Module loader
-* AMD - using Require.js
+Typescript can be compiled to use different module loader
+* CommonJS - node
+* AMD - using Require.js (browser)
+* UMD
 
-```typescript
-// import module
-import gt from "./greeter.ts"
-
-export function run() {
-   return "Hello World!";
-}
-
-```
