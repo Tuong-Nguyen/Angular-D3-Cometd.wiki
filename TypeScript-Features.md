@@ -22,7 +22,7 @@ TypeScript can be compiled into JavaScript.
 * module/namespace
 * imports: import module
 * exports: export member from module
-* `<typename>`: cast type
+* as: cast type
 
 ## Code hierarchy
 
