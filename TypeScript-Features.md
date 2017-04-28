@@ -22,5 +22,8 @@ TypeScript can be compiled into JavaScript.
 * module/namespace
 * imports: import module
 * exports: export member from module
-* <typename>: cast type
+* `<typename>`: cast type
 
+## Code hierarchy
+
+![Code Hierarchy](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/typescript/Typescript%20-%20Code%20Hierarchy.PNG)
