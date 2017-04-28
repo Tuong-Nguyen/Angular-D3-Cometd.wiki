@@ -12,6 +12,16 @@ tsc --init
 
 Typescript configuration is configured at tsconfig.json  
 
+* Add script to compile typescript files
+
+```json
+"scripts": {
+    "compile": "tsc -p ."
+  },
+```
+
+Compile script with command: `npm compile`  
+
 ### TSLint
 TSLint is a tool for checking coding standard in TypeScript
 
