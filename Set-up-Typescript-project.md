@@ -23,4 +23,5 @@ tslint --init
 ```
 
 * Rules  
-Rules are defined in tslint.json
+Rules are defined in tslint.json  
+[Rule reference](https://palantir.github.io/tslint/rules/)
