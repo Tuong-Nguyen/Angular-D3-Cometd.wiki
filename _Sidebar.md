@@ -3,6 +3,7 @@
 [D3](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/D3)  
 [RxJS](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/RxJS)  
 [Kafka](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Kafka)  
+[TypeScript](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/TypeScript-Features)  
 
 ### HTML 5
 [Web Storage](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Web-Storage)  
