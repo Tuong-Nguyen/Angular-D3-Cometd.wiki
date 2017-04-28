@@ -51,3 +51,65 @@ class Car {  // class
    }
 }
 ```
+
+### Interface
+
+### Module
+
+#### Export
+
+External module is the preferred way for defining module (namespace or internal module is not recommended by ES6)  
+
+```typescript
+   class Rectangle {
+       constructor(public height: number, public width: number) {
+       }
+   }
+
+   export { Rectangle as RectangleShape };
+}
+
+var rect = new Shapes.Rectangle(2, 4);
+```
+
+- Export Rectangle class with new name RetangleShape.
+
+#### Reference a module
+
+```typescript
+import { RectangleShape as Rect } from "./shapes.ts";
+let rect = new Rect(2, 4);
+
+import * as Shapes from "./shapes.ts";
+let rect = new Shapes.Rect(2, 4);
+```
+
+_Note_: javascript must be included in correct order for running.
+
+#### Default export
+
+When there is only 1 item for exporting, we can use default export. When importing it, we can specify whatever name we like.
+
+```typescript
+   // Export
+   export default class Rectangle {
+       constructor(public height: number, public width: number) {
+       }
+   }
+
+   // Import
+   import Rect from "./Shapes.ts";
+```
+
+### Module loader
+* AMD - using Require.js
+
+```typescript
+// import module
+import gt from "./greeter.ts"
+
+export function run() {
+   return "Hello World!";
+}
+
+```
