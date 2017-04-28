@@ -10,5 +10,5 @@ npm install tslint
 tslint --init
 ```
 
-* Rules
+* Rules  
 Rules are defined in tslint.json
