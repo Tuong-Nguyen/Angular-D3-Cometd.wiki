@@ -24,3 +24,30 @@ declare var $;
 
 $("div").text("john");
 ```
+
+## Class
+
+```typescript
+class Car {  // class
+   _engine: String; // field
+
+   constructor(engine: Engine){  // constructor
+      this.engine = engine;
+   }
+   
+   // function
+   start() {
+      return "Started " + this._engine;
+   }
+
+   // Property
+   get engine(): string {
+      return this._engine;
+   }
+
+   set engine(value: string) {
+      if(value == undefined) throw "Supply an Engine!";
+      this._engine = value;
+   }
+}
+```
