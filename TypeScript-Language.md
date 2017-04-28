@@ -1,7 +1,9 @@
-## Type inference
+## Type annotation and inference
 
 ```typescript
+// type inference: number
 var num = 2;
-```
 
-num variable is of type number.  
+// annotation: number
+var num: number = 2;
+```
