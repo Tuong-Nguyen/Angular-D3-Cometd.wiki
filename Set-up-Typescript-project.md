@@ -17,7 +17,7 @@ TSLint is a tool for checking coding standard in TypeScript
 
 * Set up test:
 ```
-npm install tslint
+npm install tslint --save
 
 tslint --init
 ```
