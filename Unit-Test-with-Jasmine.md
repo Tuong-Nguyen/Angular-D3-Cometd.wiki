@@ -8,7 +8,7 @@ describe
    it  
        expect  
 
-* Pending/Focus
+**Pending/Focus**  
 
 * xit  
 * pending  
