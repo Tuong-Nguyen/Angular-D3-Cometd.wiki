@@ -1,0 +1,1 @@
+Jasmine is the testing framework used by Angular team. Therefore, it would be good to use it for testing our Angular project.
