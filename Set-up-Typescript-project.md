@@ -1,5 +1,17 @@
 ## Set up Node project for typescript
 
+### Typescript
+
+* Install typescript
+
+```
+npm install typescript --save
+
+tsc --init
+```
+
+Typescript configuration is configured at tsconfig.json  
+
 ### TSLint
 TSLint is a tool for checking coding standard in TypeScript
 
