@@ -73,4 +73,13 @@ Add a task test into package.json
   }
 ```
 
-Run the tests with command: `npm test`
+Run the tests with command: `npm test`  
+
+Combine with `compile` script for compiling typescript files:
+
+```json
+"scripts": {
+    "compile": "tsc -p .",
+    "test": "jasmine"
+  }
+```
