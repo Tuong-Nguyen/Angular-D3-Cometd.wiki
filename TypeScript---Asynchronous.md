@@ -24,7 +24,10 @@ function doAsyncWork(resolve, reject){
 // Create a promise for async work
 let p: Promise<string> = new Promise<string>(doAsyncWork);
 
-// Handle promise result.
+// Handle promise result - THEN - CATCH
 p.then(stringData => console.log(stringData))
  .catch(reason => console.log(reason));
+
+// Handle promise - THEN: both success and error callback are used.
+p.then(stringData => console.log(stringData), reason => console.log(reason))
 ```
