@@ -43,17 +43,14 @@ This is similar to [Kafka Demonstration](https://github.com/Tuong-Nguyen/Angular
 base_dir=$(dirname $(dirname $0))
 $base_dir/bin/zookeeper-server-start $base_dir/etc/kafka/zookeeper.properties &
 $base_dir/bin/kafka-server-start $base_dir/etc/kafka/server.properties &
-$base_dir/bin/schema-registry-start $base_dir/etc/schema-registry/schema-regist$
 $base_dir/bin/kafka-rest-start $base_dir/etc/kafka-rest/kafka-rest.properties &
+$base_dir/bin/schema-registry-start $base_dir/etc/schema-registry/schema-registry.properties &
 ```
 
 * confluent-zookeeper-kafka-schema-rest-stop.sh
 
 ```sh
 base_dir=$(dirname $(dirname $0))
-$base_dir/bin/zookeeper-server-stop
-$base_dir/bin/kafka-server-stop
-$base_dir/bin/schema-registry-stop
-$base_dir/bin/kafka-rest-stop
+$base_dir/bin/zookeeper-server-stop ; $base_dir/bin/kafka-server-stop ; $base_dir/bin/schema-registry-stop ; $base_dir/bin/kafka-rest-stop
 ```
 
