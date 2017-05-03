@@ -2,8 +2,14 @@ Information about Angular 2
 
 [Bootstrap the application](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Bootstrap-application)  
 [Component](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Component)  
-    [Template](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Template)  
+&nbsp;&nbsp;&nbsp;[Template](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Template)  
+&nbsp;&nbsp;&nbsp;Life cycle
 [Service](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Service)  
+Directive
+Data Input Output
+Forms
+Pipes
+Routing
 
 ### angular-cli
 Command Line Tool for generating angular 2 code such as: 
