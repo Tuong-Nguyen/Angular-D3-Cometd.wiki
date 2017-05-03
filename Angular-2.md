@@ -2,7 +2,7 @@ Information about Angular 2
 
 [Bootstrap the application](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Bootstrap-application)  
 [Component](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Component)  
-[Template](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Template)  
+    [Template](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Template)  
 [Service](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Service)  
 
 ### angular-cli
