@@ -2,7 +2,7 @@
 
 **RxJS = Observables + Operators + Schedulers**  
 
-**_Grammar_: onNext* (onCompleted | onError)?**  
+## _Grammar_: onNext* (onCompleted | onError)?
 
 # Diagram
 ![RxJS main players](https://yakovfain.files.wordpress.com/2017/04/push.png?w=760&h=303)
