@@ -1,8 +1,8 @@
 ## Integration test Service which depends on http
 
 **Problem**: We need to test a service which uses Http for communicating with server  
-**Solution**:
-1- Set up TestBed
+**Solution**:  
+1. Set up TestBed
 
 ```typescript
   beforeEach(async(() => {
@@ -13,7 +13,7 @@
   }));
 ```
 
-1- Add asynchronous test
+1. Add asynchronous test
 
 ```typescript
     it('return list topics which has "__consumer_offsets" topic', (done) => {
