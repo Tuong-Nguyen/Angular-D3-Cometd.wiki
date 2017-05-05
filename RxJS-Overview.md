@@ -1,3 +1,9 @@
+# What is RxJS?
+
+**RxJS = Observables + Operators + Schedulers**  
+
+**_Grammar_: onNext* (onCompleted | onError)?**  
+
 # Diagram
 ![RxJS main players](https://yakovfain.files.wordpress.com/2017/04/push.png?w=760&h=303)
 
@@ -16,8 +22,10 @@ An object or a function that emits sequences of data over time.
    * `error()` - here's an error happened in the stream
    * `complete()` - the stream's over
 
-## Subscriber
-Connects `observer` and `observable`
+## Subscription
+
+A connection between `observer` and `observable`.  
+It is used to unsubscribe an observer from an obserable, ie: the observer no longer has item from observable.  
 
 ## Operator
 * `Operators` are functions that can transform the stream data between the moments when the `Observable` sent them and the function `subscribe()` received them.
