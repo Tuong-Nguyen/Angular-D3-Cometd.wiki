@@ -1,6 +1,6 @@
 # What is RxJS?
 
-**RxJS = Observables + Operators + Schedulers**  
+## RxJS = Observables + Operators + Schedulers  
 
 ## _Grammar_: onNext* (onCompleted | onError)?
 
