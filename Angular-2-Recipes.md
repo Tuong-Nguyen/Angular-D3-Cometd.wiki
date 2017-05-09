@@ -2,7 +2,7 @@
 
 **Problem**: We need to test a service which uses Http for communicating with server  
 **Solution**:  
-1. Set up TestBed
+1. Set up TestBed  
 
 ```typescript
   beforeEach(async(() => {
@@ -13,7 +13,7 @@
   }));
 ```
 
-1. Add asynchronous test
+2. Add asynchronous test  
 
 ```typescript
     it('return list topics which has "__consumer_offsets" topic', (done) => {
@@ -29,3 +29,7 @@
 
 _Note_: Do not use async function when testing with Observable. When the test fails, it is reported for another test.  
 
+## Ignore CORS in Karma tests
+
+**Problem**:
+**Solution**: 
