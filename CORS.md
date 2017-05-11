@@ -6,7 +6,9 @@ A resource makes a cross-origin HTTP request when it requests a resource from a 
 
 For example, we have an HTML page served from http://domain-a.com, beside that, it contains resources like CSS stylesheets, images or something else from http://domain-b.com. When we load resources from domain-b, it make  a cross-origin HTTP request. 
 
-Generally, for security reasons, browsers restrict cross-origin HTTP requests initiated from within scripts.So, a web application using XMLHttpRequest or Fetch could only make HTTP requests to its own domain.
+![](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/CORS_principle.png?raw=true)
+
+Generally, for security reasons, browsers restrict cross-origin HTTP requests initiated from within scripts. So, a web application using XMLHttpRequest or Fetch could only make HTTP requests to its own domain.
 
 The Cross-Origin Resource Sharing (CORS) mechanism gives web servers cross-domain access controls, which enable secure cross-domain data transfers. Modern browsers use CORS in an API container - such as XMLHttpRequest or Fetch - to mitigate risks of cross-origin HTTP requests.
 
@@ -19,4 +21,7 @@ Then the kafka-rest.properties file is open, edit it by adding:
 * `access.control.allow.origin=*`
 * `access.control.allow.methos="GET,POST,PUT,DELETE"`
 
+# 3. REF
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS
+https://www.w3.org/TR/cors/
 
