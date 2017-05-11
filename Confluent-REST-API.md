@@ -48,3 +48,6 @@ Accept: application/vnd.kafka.json.v2+json
 
 ## Reference
 [Confluent Kafka REST Proxy](http://docs.confluent.io/current/kafka-rest/docs/api.html)
+
+## CORS
+[Configure CORS - Confluent Kafka REST Proxy](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Confluent-Kafka-REST-Proxy---CORS)
