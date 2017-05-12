@@ -1,14 +1,22 @@
-## Architecture
+# Architecture
 
 ![Confluent Kafka REST proxy Architecture](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/Confluent%20Kafka%20REST%20Proxy/Confluent%20Kafka%20REST%20proxy.png)
 
+# Send and Read message
 ## Embedded format
-Embedded format is used for formatting data in Kafka. There are 3 formats: Avro - Json and Binary (default).
+Embedded format is used for formatting data in Kafka. There are 3 formats: 
+* Avro  
+* Json  
+* Binary (default).  
 
-### Embedded format when sending and reading message from a topic
+**Message must be sent and read using the same embedded format.** Otherwise, the result is incorrect.
+
+### Example: using Json as Embedded format when sending and reading message from a topic
+
 * Send a message to a topic:  
 
-Content-Type header is used for specifying the embedded format.
+Content-Type header is used for specifying the embedded format. (application/vnd.kafka.json.v2+json
+) 
 Value of each message must be in JSON format
 
 ```
@@ -31,7 +39,8 @@ Body:
 }
 ```
 
-* Create an consumer instance for reading
+* Create an consumer instance for reading  
+
 The embedded format must be set for consumer to de-serialize messages in the topic.
 
 ```
@@ -43,7 +52,8 @@ The embedded format must be set for consumer to de-serialize messages in the top
 }
 ```
 
-* Read messages
+* Read messages  
+
 Accept header is used in reading message
 
 ```
