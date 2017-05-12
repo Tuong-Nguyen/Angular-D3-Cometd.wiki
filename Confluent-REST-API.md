@@ -1,3 +1,7 @@
+## Architecture
+
+![Confluent Kafka REST proxy Architecture](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/Confluent%20Kafka%20REST%20Proxy/Confluent%20Kafka%20REST%20proxy.png)
+
 ## Embedded format
 Embedded format is used for formatting data in Kafka. There are 3 formats: Avro - Json and Binary (default).
 
