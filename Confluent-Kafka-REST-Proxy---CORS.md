@@ -23,6 +23,11 @@ Then the kafka-rest.properties file is open, edit it by adding:
 
 Further more, http://docs.confluent.io/current/kafka-rest/docs/config.html
 
+### Confluent 3.2.1 - Testing:
+Confluent Kafka REST proxy does not return Allow-Controll-Allow-Origin for GET request even though it is configured. (An issue is raised - https://github.com/confluentinc/kafka-rest/issues/308).
+
+A workaround is not set Content-Type for GET request, browser does not check CORS for this GET request. Otherwise, browser will reject the response when it does not contain valid Allow-Controll-Allow-Origin.
+
 # 3. REF
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS
 * https://www.w3.org/TR/cors/
