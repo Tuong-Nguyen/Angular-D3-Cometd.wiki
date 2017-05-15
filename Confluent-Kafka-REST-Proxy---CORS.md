@@ -19,7 +19,7 @@ In confluent folder, type command:
 Then the kafka-rest.properties file is open, edit it by adding:
 
 * `access.control.allow.origin=*`
-* `access.control.allow.methos="GET,POST,PUT,DELETE"`
+* `access.control.allow.methods="GET,POST,PUT,DELETE"`
 
 Further more, http://docs.confluent.io/current/kafka-rest/docs/config.html
 
