@@ -35,6 +35,7 @@ It is used to unsubscribe an observer from an obserable, ie: the observer no lon
 
 ![Filter marble diagram](https://yakovfain.files.wordpress.com/2017/04/marble.png?w=760&h=353)
 ### Read more
+* [Choose an operator](http://reactivex.io/rxjs/manual/overview.html#choose-an-operator)
 * [A Decision Tree of Observable Operators](http://reactivex.io/documentation/operators.html#tree)
 * [Operators By Category](http://reactivex.io/documentation/operators.html#categorized)
 
