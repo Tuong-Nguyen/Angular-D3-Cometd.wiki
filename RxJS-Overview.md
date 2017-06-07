@@ -25,6 +25,23 @@ An object or a function that emits sequences of data over time.
    * `error()` - here's an error happened in the stream
    * `complete()` - the stream's over
 
+```java
+Subscriber<String> mySubscriber = new Subscriber<String>() {
+   @Override
+   public void onCompleted() {
+      Log.i(TAG, "Rx Java events completed");
+   }
+   @Override
+   public void onError(Throwable e) {
+      Log.e(TAG, "Error found processing stream", e);
+   }
+   @Override
+   public void onNext(String s) {
+      Log.i(TAG, "New event -" + s);
+   }
+};
+```
+
 ## Subscription
 
 A connection between `observer` and `observable`.  
