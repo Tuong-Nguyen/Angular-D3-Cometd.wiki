@@ -110,9 +110,7 @@ getTextFromNetwork("http://demo1472539.mockable.io/mytext")
   .subscribe(new MySubscriber())
 );
 ```
-## Subject:
-
-Subject = Observable + Observer
+## Subject = Observable + Observer
 
 - AsyncSubject: Subjects that will only emit the last item emitted by the source Observable when the source Observer completes the stream by calling onComplete()  
 - PublishSubject: The Subject only delivers to the Observers the events emitted after their subscription  
