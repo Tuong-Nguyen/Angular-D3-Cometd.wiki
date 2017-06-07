@@ -15,6 +15,10 @@ An object or a function that emits sequences of data over time.
 * **Cold observables** waits until an observer subscribes to it before it begins to emit items, and so such an observer is guaranteed to see the whole sequence from the beginning. (ex: watch video)
    * Cold observables usually refer to arrays or single values that have been converted to be used within RxJS.
 
+### Examples:
+- HTTP Requests.
+- UI Events.
+
 ## Observer
 * An object or a function that knows how to process the sequences of data
 * Observer must implement three methods:
@@ -25,15 +29,20 @@ An object or a function that emits sequences of data over time.
 ## Subscription
 
 A connection between `observer` and `observable`.  
-It is used to unsubscribe an observer from an obserable, ie: the observer no longer has item from observable.  
+It is used to **unsubscribe** an observer from an observable, ie: the observer no longer has item from observable.  
 
 ## Operator
 * `Operators` are functions that can transform the stream data between the moments when the `Observable` sent them and the function `subscribe()` received them.
 * Each operator is a function that takes an `Observable` as an argument, transforms it and returns another `Observable`
 ### Example
+- Transform items of an Observable
 `filter()`
+![Filter marble diagram](https://yakovfain.files.wordpress.com/2017/04/marble.png?w=760&h=353)  
 
-![Filter marble diagram](https://yakovfain.files.wordpress.com/2017/04/marble.png?w=760&h=353)
+- Merge items of multiple Observables
+
+- Observable -> Observables - Items
+
 ### Read more
 * [Choose an operator](http://reactivex.io/rxjs/manual/overview.html#choose-an-operator)
 * [A Decision Tree of Observable Operators](http://reactivex.io/documentation/operators.html#tree)
