@@ -4,6 +4,8 @@
 
 ## _Grammar_: onNext* (onCompleted | onError)?
 
+![RxJS main players](https://yakovfain.files.wordpress.com/2017/04/push.png?w=760&h=303)
+
 # Players
 ## Observable
 An object or a function that emits sequences of data over time.
@@ -31,7 +33,7 @@ It is used to **unsubscribe** an observer from an observable, ie: the observer n
 ## Operator
 * `Operators` are functions that can transform the stream data between the moments when the `Observable` sent them and the function `subscribe()` received them.
 * Each operator is a function that takes an `Observable` as an argument, transforms it and returns another `Observable`
-![Marble diagram](http://reactivex.io/assets/operators/legend.png)
+
 ### Example
 - Create an Observable: [Interval](http://reactivex.io/documentation/operators/interval.html)  
 
@@ -85,8 +87,33 @@ getTextFromNetwork("http://demo1472539.mockable.io/mytext")
   .subscribe(new MySubscriber())
 );
 ```
+## Subject:
+
+Subject = Observable + Observer
+
+- AsyncSubject: Subjects that will only emit the last item emitted by the source Observable when the source Observer completes the stream by calling onComplete()  
+- PublishSubject: The Subject only delivers to the Observers the events emitted after their subscription  
+- ReplaySubject: Emits all the events emitted by the source Observable, even those that were emitted before the subscription is made  
+- BehaviorSubject: Emits the last emitted item by the source Observable when the subscription is done, then continues to any other items emitted by the source observable  
+
+```java
+PublishSubject<Integer> pubSubject = PublishSubject.create();
+pubSubject.onNext(1);
+pubSubject.onNext(2);
+Subscription subscription = pubSubject.subscribe(new Action1<Integer>() {
+   @Override
+   public void call(Integer integer) {
+      Log.i(TAG, "New Event received from PublishSubject: " + integer);
+   }
+});
+pubSubject.onNext(3);
+pubSubject.onNext(4);
+subscription.unsubscribe();
+pubSubject.onNext(5);
+pubSubject.onCompleted();
+```
 
 # Marble diagram
 All RxJS documentation accompanies its explanations with `marble diagram`, so we need to know it's legends
 
-![RxJS main players](https://yakovfain.files.wordpress.com/2017/04/push.png?w=760&h=303)
+![Marble diagram](http://reactivex.io/assets/operators/legend.png)
