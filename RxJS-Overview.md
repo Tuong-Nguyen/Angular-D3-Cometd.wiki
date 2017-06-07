@@ -4,9 +4,6 @@
 
 ## _Grammar_: onNext* (onCompleted | onError)?
 
-# Diagram
-![RxJS main players](https://yakovfain.files.wordpress.com/2017/04/push.png?w=760&h=303)
-
 # Players
 ## Observable
 An object or a function that emits sequences of data over time.
@@ -92,3 +89,4 @@ getTextFromNetwork("http://demo1472539.mockable.io/mytext")
 # Marble diagram
 All RxJS documentation accompanies its explanations with `marble diagram`, so we need to know it's legends
 
+![RxJS main players](https://yakovfain.files.wordpress.com/2017/04/push.png?w=760&h=303)
