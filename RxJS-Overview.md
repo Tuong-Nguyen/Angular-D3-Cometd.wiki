@@ -18,6 +18,12 @@ An object or a function that emits sequences of data over time.
 - HTTP Requests.
 - UI Events.
 
+```java
+Observable<String> myObservable = Observable.from(Arrays.asList("Hello from RxJava",
+   "Welcome...",
+   "Goodbye"));
+```
+
 ## Observer
 * An object or a function that knows how to process the sequences of data
 * Observer must implement three methods:
