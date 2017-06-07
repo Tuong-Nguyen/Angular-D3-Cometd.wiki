@@ -79,6 +79,16 @@ switching.
 - AndroidSchedulers.mainThread(): Creates a Scheduler that executes the required work on the Android application main thread. This Android Scheduler, provided by the RxAndroid library, is based on the HandlerThread that runs the unit of work serially.
 - HandlerScheduler.from(Handler): Creates a Scheduler that executes work on a specified Handler. The AndroidSchedulers.mainThread() is of specialization of this Scheduler that runs on a Handler attached to the Android UI thread.  
 
+__Example__: Execute http request on IO threads and execute result on Main Thread.
+   
+```java
+getTextFromNetwork("http://demo1472539.mockable.io/mytext")
+  .subscribeOn(Schedulers.io())
+  .observeOn(AndroidSchedulers.mainThread())
+  .subscribe(new MySubscriber())
+);
+```
+
 # Marble diagram
 All RxJS documentation accompanies its explanations with `marble diagram`, so we need to know it's legends
 
