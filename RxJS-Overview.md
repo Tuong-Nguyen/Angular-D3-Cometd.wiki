@@ -34,15 +34,19 @@ It is used to **unsubscribe** an observer from an observable, ie: the observer n
 ## Operator
 * `Operators` are functions that can transform the stream data between the moments when the `Observable` sent them and the function `subscribe()` received them.
 * Each operator is a function that takes an `Observable` as an argument, transforms it and returns another `Observable`
+![Marble diagram](http://reactivex.io/assets/operators/legend.png)
 ### Example
+- Create an Observable: [Interval](http://reactivex.io/documentation/operators/interval.html)  
+
 - Transform items of an Observable
 `filter()`
 ![Filter marble diagram](https://yakovfain.files.wordpress.com/2017/04/marble.png?w=760&h=353)  
 
-- Merge items of multiple Observables
+- Multiple Observables: [Merge Operator](http://reactivex.io/documentation/operators/merge.html)
 
-- Observable -> Observables - Items
+- Observable -> Observables - Items: [flatMap](http://reactivex.io/documentation/operators/flatmap.html)  
 
+- Error Handling Operator: [Catch](http://reactivex.io/documentation/operators/catch.html)  
 ### Read more
 * [Choose an operator](http://reactivex.io/rxjs/manual/overview.html#choose-an-operator)
 * [A Decision Tree of Observable Operators](http://reactivex.io/documentation/operators.html#tree)
@@ -57,14 +61,24 @@ Allowing us introduce *multithreading* into our cascade of `Observable` operator
 * Can be called multiple times at various points during the chain of Observable operators in order to changes on which thread certain of those operators operate.
 
 ### `SubscribeOn` operator
-* By default, `Observable` and the chain of operators wil do its work and notify its observer on the same thread which `Subscribe` method is called. The `SubscribeOn` operator changes this behavior by specifying a different `Scheduler` on which the `Observable` should operate.
+* By default, `Observable` and the chain of operators will do its work and notify its observer on the same thread which `Subscribe` method is called. The `SubscribeOn` operator changes this behavior by specifying a different `Scheduler` on which the `Observable` should operate.
 * The `SubscribeOn` operator designates which thread the `Observable` will begin operating on, no matter at what point in the chain of operators that operator is called.
 
 ![Scheduler](http://reactivex.io/documentation/operators/images/schedulers.png)
 
 Ref: http://reactivex.io/documentation/scheduler.html
 
+###Scheduler Types:
+- Schedulers.immediate(): Default Scheduler that returns a Scheduler that executes the work immediately in the current thread.  
+- Schedulers.trampoline(): Returns a Scheduler that queues work in the current thread to be executed after the current work completes.  
+- Schedulers.newThread(): Returns a Scheduler, spawns a new thread, and executes the work on the new Thread.  
+- Schedulers.computation(): Returns a Scheduler intended for computational intensive work. This can be used for event loops, processing callbacks, and other computational work. Do not perform blocking IO work on this Scheduler. This Scheduler uses a fixed thread pool size where the size is dependent on the CPUs to optimize CPU usage and minimize CPU
+switching.
+- Schedulers.io(): Creates and returns a Scheduler that executes the work of a cached pool of threads that grows and shrinks as needed, reusing already created threads that are idle to execute the require work. This Scheduler is intended for asynchronously performing blocking IO tasks, such as network or file system read and write.
+- Scheduler.from(Executor): Creates a Scheduler that will execute the unit of work on the java.util.concurrent.Executor passed as argument.
+- AndroidSchedulers.mainThread(): Creates a Scheduler that executes the required work on the Android application main thread. This Android Scheduler, provided by the RxAndroid library, is based on the HandlerThread that runs the unit of work serially.
+- HandlerScheduler.from(Handler): Creates a Scheduler that executes work on a specified Handler. The AndroidSchedulers.mainThread() is of specialization of this Scheduler that runs on a Handler attached to the Android UI thread.  
+
 # Marble diagram
 All RxJS documentation accompanies its explanations with `marble diagram`, so we need to know it's legends
 
-![Marble diagram](http://reactivex.io/assets/operators/legend.png)
