@@ -66,6 +66,7 @@ npm install --save-dev gulp-babel babel-preset-es2015
 - Enable Node: File > Settings > Languages & Frameworks > Node.js and NPM > Enable  
 - Set JavaScript version: File > Settings > Languages & Frameworks > JavaScript: JavaScript Language version = ECMAScript 6; Prefer Strict mode  
 - File watcher: File > Settings > Tools > File Watchers: Add Babel
+- Show NPM scripts: Right click on package.json > Show npm scripts
 
 
 
