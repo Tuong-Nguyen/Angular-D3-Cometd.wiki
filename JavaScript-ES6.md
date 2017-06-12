@@ -9,6 +9,7 @@ NPM: node package management - Like Maven or Gradle for Java. This tool allows u
 
 **package.json**: configuration file  
 
+#### Install packages
 ```cmd
 # install gulp-cli library into the project
 npm install gulp-cli
@@ -20,10 +21,45 @@ npm install gulp-cli -g
 npm install gulp-cli --save-dev
 ```
 
+#### Run scripts:
+npm can run commands defined in scripts section of package.json
+
+```cmd
+# run a command
+npm run [command]
+```
+
 ### Gulp
 Gulp: tool for running tasks  
 
-Install: `npm install gulp-cli -g`  
+- Install: `npm install gulp-cli -g`  
+- Add gulpfile.js for defining tasks:
+
+```javascript
+var gulp = require('gulp');
+
+gulp.task('default', function() {
+    // place code for your default task here
+});
+
+```
+
+### Babel
+Babel transpiles ES6 to ES5 so that they can be run on Browsers  
+
+- Install: `npm install --save-dev babel-cli babel-preset-env`  
+- Add .babelrc file for defining configuration:  
+
+```json
+{
+  "presets": ["env"]
+}
+```
+
+### Webstorm
+- Enable Node: File > Settings > Languages & Frameworks > Node.js and NPM > Enable
+
+
 
 
 
