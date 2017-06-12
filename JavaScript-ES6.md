@@ -73,3 +73,6 @@ function str(stringArrays, ...values){
 
 str`a = ${3 + 5}`;
 ```
+
+# Practices
+http://es6katas.org/
