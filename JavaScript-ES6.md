@@ -32,7 +32,7 @@ logSomething('hello', ' and overriding');
 Put arguments into an array
 
 ```javascript
-function join(...items) {
+    function join(...items) {
         return items.join(' ');
     }
 
@@ -48,4 +48,28 @@ Break an array into individual elements
     }
 
     console.log(sum(...[1, 2, 3]));
+```
+
+## Template string
+- Multiple lines
+- Interpolation ${}
+- Tag string: prefix a template string with a function
+
+```javascript
+// multiple line
+let multiple = `this is
+multiple line string`;
+
+// Interpolate expression into string
+let a = 3;
+let s = `a = ${a}`;
+
+// Tag string
+// stringArrays: array of string separated by interpolations
+// values: interpolations values
+function str(stringArrays, ...values){
+   return values[0] + stringArrays[0];
+}
+
+str`a = ${3 + 5}`;
 ```
