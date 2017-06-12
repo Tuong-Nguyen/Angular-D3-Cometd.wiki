@@ -4,6 +4,7 @@
 [RxJS](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/RxJS)  
 [Kafka](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Kafka)  
 [TypeScript](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/TypeScript)   
+[JavaScript ES6](JavaScript-ES6)  
 
 ### HTML 5
 [Web Storage](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Web-Storage)  
