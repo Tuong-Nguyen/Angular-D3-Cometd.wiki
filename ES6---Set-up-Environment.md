@@ -91,4 +91,4 @@ https://karma-runner.github.io/1.0/config/configuration-file.html
 - File watcher: File > Settings > Tools > File Watchers: Add Babel
 - Show NPM scripts: Right click on package.json > Show npm scripts  
 - Show Gulp tasks: Right click on gulpfile.js > Show gulp tasks  
-
+- Add intellisense for libraries: File > Settings > Languages & Frameworks > JavaScript > Libraries: Download - Select the library and download.  
