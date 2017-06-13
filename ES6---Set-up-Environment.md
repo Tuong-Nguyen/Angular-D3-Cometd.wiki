@@ -62,9 +62,33 @@ Babel transpiles ES6 to ES5 so that they can be run on Browsers
 npm install --save-dev gulp-babel babel-preset-es2015
 ```
 
+### Jasmine
+Jasmine is a unit test framework  
+
+- [Installation](Unit-Test-with-Jasmine#setup-jasmine)
+
+### Karma
+Karma is a tool for running tests on browser
+
+- Installation:
+
+```cmd
+# Install Karma
+npm install karma --save-dev
+# install plugins
+npm install karma-jasmine karma-chrome-launcher karma-firefox-launcher jasmine-core --save-dev
+# install karma-cli
+npm install -g karma-cli
+```
+
+- Configure Karma: run `karma init` and answer the question. File karma.conf.js is created which can be updated later.  
+
+https://karma-runner.github.io/1.0/config/configuration-file.html
+
 ### Webstorm
 - Enable Node: File > Settings > Languages & Frameworks > Node.js and NPM > Enable  
 - Set JavaScript version: File > Settings > Languages & Frameworks > JavaScript: JavaScript Language version = ECMAScript 6; Prefer Strict mode  
 - File watcher: File > Settings > Tools > File Watchers: Add Babel
 - Show NPM scripts: Right click on package.json > Show npm scripts  
 - Show Gulp tasks: Right click on gulpfile.js > Show gulp tasks  
+
