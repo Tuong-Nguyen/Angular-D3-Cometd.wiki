@@ -1,13 +1,13 @@
 Jasmine is the testing framework used by Angular team. Therefore, it would be good to use it for testing our Angular project.
 ### Jasmine
 #### Structure
-
+`
 describe  
-   beforeAll/afterAll
-   beforeEach/afterEach
-   it  
+   beforeAll/afterAll  
+   beforeEach/afterEach  
+   it    
        expect  
-
+`
 **Pending/Focus**  
 
 * xit  
@@ -81,5 +81,24 @@ Combine with `compile` script for compiling typescript files:
 "scripts": {
     "compile": "tsc -p .",
     "test": "jasmine"
+  }
+```
+## Continuous Testing
+- Install `nodemon` which monitors file changes and restart the application when there are changes.
+`
+npm install nodemon --save-dev
+'
+- Configure nodemone `nodemon.json`
+`json
+{
+  "verbose": true,
+  "ignore": ["*.ts", "node_modules/"]
+}
+`
+- Add npm script to run test when there are changes
+```json
+"scripts": {
+    "compile": "tsc -p .",
+    "testwatch": "nodemon -x npm run test"
   }
 ```
