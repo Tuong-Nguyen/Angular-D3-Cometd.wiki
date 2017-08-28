@@ -15,3 +15,5 @@
 ```
 # Live Demos
 * **[Layout Demos](https://tburleson-layouts-demos.firebaseapp.com/)**
+# Read more
+* https://medium.freecodecamp.org/even-more-about-how-flexbox-works-explained-in-big-colorful-animated-gifs-a5a74812b053
