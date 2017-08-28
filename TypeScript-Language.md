@@ -1,3 +1,10 @@
+## Variable declaration
+### let
+- Must be defined before used.
+- Block-scoped
+
+### const
+
 ## Type annotation and inference
 
 ```typescript
@@ -64,6 +71,21 @@ if (typeof age === "number") {
 }
 ```
 
+## Function
+* Signature: `function add(a: number, b: number) => number`
+- name
+- number of parameters
+- type of parameters
+- return value
+
+* Optional parameter: `function add(a: number, b?: number) => number`
+- last parameter.
+- Value is `undefined` if it is not input.
+
+* Default value parameter: `function add(a: number, b: number = 0) => number`
+
+* Rest parameter: `function add(a: number, ...argArray: number[]) => number`
+
 ## Class
 
 ```typescript
@@ -96,18 +118,11 @@ class Car {  // class
 
 ### Abstract class: abstract method
 
-## Variable declaration
-### let
-- Must be defined before used.
-- Block-scoped
-
-### const
-
 ### Interface
 
-### Module
+## Module
 
-#### Export
+### Export
 
 External module is the preferred way for defining module (namespace or internal module is not recommended by ES6)  
 
@@ -125,7 +140,7 @@ var rect = new Shapes.Rectangle(2, 4);
 
 - Export Rectangle class with new name RetangleShape.
 
-#### Reference a module
+### Reference a module
 
 ```typescript
 import { RectangleShape as Rect } from "./shapes.ts";
@@ -137,7 +152,7 @@ let rect = new Shapes.Rect(2, 4);
 
 _Note_: javascript must be included in correct order for running.
 
-#### Default export
+### Default export
 
 When there is only 1 item for exporting, we can use default export. When importing it, we can specify whatever name we like.
 
@@ -158,3 +173,14 @@ Typescript can be compiled to use different module loader
 * AMD - using Require.js (browser)
 * UMD
 
+## Generic
+```typescript
+class FootballGame<T implement IFootbalClub> {
+}
+```
+
+## Decorator
+* Class
+* Property
+* Method
+* Parameter
