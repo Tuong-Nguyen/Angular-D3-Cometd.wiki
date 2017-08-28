@@ -1,3 +1,4 @@
+![Flex layout](https://cloud.githubusercontent.com/assets/210413/20034148/49a4fb62-a382-11e6-9822-42b90dec69be.jpg)
 # Static APIs
 * Flex container: [API for DOM containers](https://github.com/angular/flex-layout/wiki/Declarative-API-Overview#api-for-dom-containers)
 
