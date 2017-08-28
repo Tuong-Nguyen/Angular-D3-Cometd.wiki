@@ -6,8 +6,31 @@
 <ns-pony [name]="pony.fullName()"></ns-pony>
 ```
 
-Option 2 is preferred.
-Changes are detected by the framework. Bind Model to View.
+- Option 2 is preferred.  
+- Changes are detected by the framework.  
+- Bind Model to View.
+
+# Event
+
+```html
+<div (click)="onButtonClick($event)">
+   <button>Click me!</button>
+</div>
+```
+- Call method/statements when event happens.
+- Event is bubbled up: Click div or click button.
+- Send event object by: $event
+- Event is continued bubbled up after the method is called. Cancel with `event.stopPropagation();`
+- Prevent default behavior by: `event.preventDefault();`
+
+* Differences between the 2 lines below:
+```html
+<component [property]="doSomething()"></component>
+
+<component (event)="doSomething()"></component>
+```
+- First line: doSomething is reevaluated for every change detection cycle.
+- Second line: doSomething is called when event happens.
 
 ### Add many element with *ngFor
 Structure directive: add - remove dom elements.
