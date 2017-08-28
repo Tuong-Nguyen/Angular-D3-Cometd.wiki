@@ -22,6 +22,7 @@
 - Send event object by: $event
 - Event is continued bubbled up after the method is called. Cancel with `event.stopPropagation();`
 - Prevent default behavior by: `event.preventDefault();`
+    
 
 * Differences between the 2 lines below:
 ```html
