@@ -1,3 +1,14 @@
+# Property Binding
+
+```html
+<ns-pony name="{{ pony.fullName() }}"></ns-pony>
+
+<ns-pony [name]="pony.fullName()"></ns-pony>
+```
+
+Option 2 is preferred.
+Changes are detected by the framework. Bind Model to View.
+
 ### Add many element with *ngFor
 Structure directive: add - remove dom elements.
 
