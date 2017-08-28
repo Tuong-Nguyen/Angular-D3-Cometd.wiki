@@ -4,13 +4,24 @@
 // type inference: number
 var num = 2;
 
-var a; // a is "any" type
+// a is "any" type
+var a; 
 
 // type annotation: number
 var num: number = 2;
 
+// type annotation: boolean
+var boolvar: boolean = true;
+
+// type annotation: string
+var message: string = 'Hello';
+
 // init is a function type which accept 1 string parameter and return void.
 var init: (s: string) => void;
+
+// POJO - duck typing: type { id: number, name: string }
+var obj = { id: 10, name: 'Google'};
+
 ```
 
 * Ambient declaration
@@ -23,6 +34,34 @@ var init: (s: string) => void;
 declare var $;
 
 $("div").text("john");
+```
+
+## Enum
+
+```typescript
+enum DoorState = {
+    Open,
+    Closed
+}
+
+DoorState.Open // return 0
+DoorState[0] // return Open
+DoorState["Open"] // return 0
+```
+
+## Union
+
+```typescript
+var StringOrNumber = string | number;
+
+var age: StringOrNumber ;
+age = 'Hello';
+age = 10;
+
+// Type guard
+if (typeof age === "number") {
+    var test = age * 10; 
+}
 ```
 
 ## Class
@@ -51,6 +90,18 @@ class Car {  // class
    }
 }
 ```
+
+### Inheritance: 
+- single inheritance
+
+### Abstract class: abstract method
+
+## Variable declaration
+### let
+- Must be defined before used.
+- Block-scoped
+
+### const
 
 ### Interface
 
