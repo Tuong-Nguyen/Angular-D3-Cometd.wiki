@@ -179,8 +179,30 @@ class FootballGame<T implement IFootbalClub> {
 }
 ```
 
-## Decorator
+## Decorator: function
 * Class
+```typescript
+function decorator(constructor: Function)
+```
+
+- Parameter: Class prototype
+- Called when class is created.
 * Property
+```typescript
+function decorator(target:any, propertyKey: string)
+```
+
+- Parameter: Class prototype and property name
+
 * Method
+```typescript
+function decorator(target:any, methodName: string, methodDescription: any)
+```
+- Parameter: Class prototype, method name, method description
+
 * Parameter
+```typescript
+function decorator(target:any, methodName: string, parameterIndex: number)
+```
+- Parameter: Class prototype, method name, parameter index.
+
