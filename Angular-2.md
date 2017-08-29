@@ -3,12 +3,12 @@ Information about Angular 2
 ![Angular 2 Architecture](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/angular2/angular2-architecture.PNG)
 
 [Bootstrap the application](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Bootstrap-application)  
-[Component](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Component)  
-&nbsp;&nbsp;&nbsp;[Template](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Template)  
-&nbsp;&nbsp;&nbsp;Life cycle    
 [Dependency Injection](Angular-2-Dependency-Injection)   
 [Service](Angular-Service)  
 Directive  
+[Component](Angular-2---Component)  
+&nbsp;&nbsp;&nbsp;[Template](Angular-2---Template)  
+&nbsp;&nbsp;&nbsp;Life cycle    
 Data Input Output  
 Forms  
 Pipes  
