@@ -6,7 +6,8 @@ Information about Angular 2
 [Component](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Component)  
 &nbsp;&nbsp;&nbsp;[Template](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Template)  
 &nbsp;&nbsp;&nbsp;Life cycle  
-[Service](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-2---Service)  
+[Dependency Injection](Angular-2-Dependency-Injection) 
+Service 
 Directive  
 Data Input Output  
 Forms  
