@@ -1,4 +1,4 @@
-# Model (Component) - View (Template) Binding
+# View (Template) - Model (Component) Binding
 
 ## Property binding
 ```html
@@ -33,6 +33,22 @@
 ```
 - First line: doSomething is reevaluated for every change detection cycle.
 - Second line: doSomething is called when event happens.
+
+## 2-way binding: Property and Event
+
+**Pattern**: size value and sizeChange event pattern.  
+    - Declare `size` property and `sizeChange` event in the component
+    - Parent can use 2-way binding with this component.
+
+```html
+<my-sizer [(size)]="fontSizePx"></my-sizer>
+
+<my-sizer [size]="fontSizePx" (sizeChange)="fontSizePx=$event"></my-sizer>
+```
+
+Bind size property and sizeChange event of component to parent's fontSizePx property.
+
+## Directives for building template:
 
 ### Add many element with *ngFor
 Structure directive: add - remove dom elements.
