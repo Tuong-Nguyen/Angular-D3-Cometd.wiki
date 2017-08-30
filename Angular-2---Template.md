@@ -1,5 +1,6 @@
-# Property Binding
+# Model (Component) - View (Template) Binding
 
+## Property binding
 ```html
 <ns-pony name="{{ pony.fullName() }}"></ns-pony>
 
@@ -10,7 +11,7 @@
 - Changes are detected by the framework.  
 - Bind Model to View.
 
-# Event
+## Event Binding
 
 ```html
 <div (click)="onButtonClick($event)">
