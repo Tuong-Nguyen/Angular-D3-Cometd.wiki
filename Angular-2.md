@@ -8,7 +8,6 @@ Information about Angular 2
 [Directive](Angular-Directive)  
 [Component](Angular-2---Component)  
 &nbsp;&nbsp;&nbsp;[Template](Angular-2---Template)  
-Data Input Output  
 Forms  
 Pipes  
 Routing  
