@@ -41,18 +41,6 @@ export const appRoutes: Routes = [
 ```html
 <base href="/">
 ```
-### Accessing route's parameter
-
-Component can access route's parameter using ActivatedRoute instance which is injected through constructor
-
-```typescript
-// for route
-  {path: "events/:id", component: EventDetailsComponent}
-
-// id parameter can be accessed as:
-  id = this.route.snapshot.params["id"];
-```
-
 ### Link to route
 
 **routerLink** can be used for linking an element to a route.
@@ -61,25 +49,73 @@ Component can access route's parameter using ActivatedRoute instance which is in
 <div [routerLink]="['/events', event.id]" class="well hoverwell thumbnail">
 </div>
 ```
+* `[routerLink]="['/events', event.id]"` <=> `routerLink="{{['events', event.id]}}"`
+
+### Accessing route's parameter
+
+* Component can access route's parameter using ActivatedRoute instance which is injected through constructor
+```typescript
+constructor(private route: ActivatedRoute) {}
+```
+```typescript
+// for route
+  {path: "events/:id", component: EventDetailsComponent}
+
+// id parameter can be accessed as:
+  id = this.route.snapshot.params["id"];
+```
+* When route changes, we need to subscribe `params` observable to get new params
+```typescript
+  this.route.params.subscribe(
+     (params: Params) => {
+        id = params["id"];
+     }
+  )
+```
+* **Angular `unsubcribe` the subscription automatically when the component is destroyed**
+### Query parameters & Fragment
+#### Pass to route
+* `queryParams` is a key-value object
+```
+<a routerLink="/users" [queryParams]="{allowEdit: '1'}">User name</a>
+<!-- http://localhost:4200/users?allowEdit=1 -->
+```
+* `fragment` is string value
+```
+<a routerLink="/users" fragment="loading">User name</a>
+<!-- http://localhost:4200/users#loading -->
+```
+#### Retrieve in component
+Similar to `params`, we can get `queryParams` and `fragment` from `<ActivatedRoute>.snapshot.queryParams` and `<ActivatedRoute>.snapshot.fragment` or subscribe the `<ActivatedRoute>.queryParams` or `<ActivatedRoute>.fragment`
 
 ### Navigating from code
-
-Router instance can be used in Component for navigating to route
-
+* Router instance can be used in Component for navigating to route
 ```typescript
-export class CreateEventComponent {
+export class UsersComponent {
   // inject Router instance
   constructor(private router:Router){}
 
   public cancel (){
     // navigate to a route
-    this.router.navigate(["/events"]);
+    this.router.navigate(["/users/events"]);
   }
 }
 ```
-
+* To use relative route, we can add `relativeTo` a route parameter
+```typescript
+this.router.navigate(["events"], {relativeTo: this.route})
+```
+### Nested Routes
+* Use `children` property of Route
+```typescript
+const appRoutes: Routes = [
+  {path: 'widgets', component: WidgetsComponent, children: [
+     {path: 'new', component: AddWidgetComponent}
+  ]}
+];
+```
+* In parent component's template, use `<router-outlet></router-outlet>` to load child component
 ### Guarding route
-
 Route's **canActivate ** property can be used for not allowing to access the route. It can be set to a service (ex: EventRouteActivator) which implement CanActivate interface.
 
 ```typescript
