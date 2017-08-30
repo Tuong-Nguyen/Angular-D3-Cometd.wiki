@@ -8,7 +8,7 @@
 ```
 
 - Option 2 is preferred.  
-- Changes are detected by the framework.  
+- Changes are detected by the framework -> Update View  
 - Bind Model to View.
 
 ## Event Binding
@@ -47,6 +47,8 @@
 ```
 
 Bind size property and sizeChange event of component to parent's fontSizePx property.
+
+_Note_: Form elements (input and select) do not support this pattern. Fortunately, `NgModel` directive can be used.
 
 ## Directives for building template:
 
