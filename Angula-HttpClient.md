@@ -15,17 +15,18 @@ get<IResponseData>("URL"): Observable<IResponseData>
 
 Error: HttpErrorResponse
 
+## Observable:
 ### Transform Data
 map
 
 ### Retry
 retry
 
-### Options
+## Options
 - HttpParams: URL params
 - HttpHeaders: request header
 
-### Interceptors
+## Interceptors
 * Request Interceptor:
 
 ```typescript
@@ -70,7 +71,7 @@ export class ErrorHandlerInterceptor implements HttpInterceptor {
 }
 ```
 
-### Test - HttpClientTestingModule, HttpTestingController
+## Test - HttpClientTestingModule, HttpTestingController
 
 ```typescript
 describe('RaceService', () => {
