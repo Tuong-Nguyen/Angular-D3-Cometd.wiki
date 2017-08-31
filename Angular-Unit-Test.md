@@ -119,7 +119,10 @@ _Note_: fakeAsync has drawbacks; ex: cannot track XHR requests.
 ## Unit Test Guidelines
 ### Component
 #### @Input
+- Verify basic appearance
+- Test UI Logic.
 #### @Output
+- Check event is notified with correct argument after an action.
 
 ### Form
 #### Field validity
@@ -127,11 +130,7 @@ _Note_: fakeAsync has drawbacks; ex: cannot track XHR requests.
 #### Form validity
 #### Form submission
 
-### Mock: jasmine spy
-```typescript
-// create an object with multiple spys
-const localStorage = jasmine.createSpyObj('Name', ['get']);
-```
+
 
 [Unit Test - Codecraft](https://codecraft.tv/courses/angular/unit-testing/overview/)  
 [Testing - Angular)(https://angular.io/guide/testing)
