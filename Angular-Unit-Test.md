@@ -133,4 +133,4 @@ _Note_: fakeAsync has drawbacks; ex: cannot track XHR requests.
 
 
 [Unit Test - Codecraft](https://codecraft.tv/courses/angular/unit-testing/overview/)  
-[Testing - Angular)(https://angular.io/guide/testing)
+[Testing - Angular](https://angular.io/guide/testing)
