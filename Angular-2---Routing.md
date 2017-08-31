@@ -116,7 +116,7 @@ const appRoutes: Routes = [
 ```
 * In parent component's template, use `<router-outlet></router-outlet>` to load child component
 ### Guarding route
-Route's **canActivate ** property can be used for not allowing to access the route. It can be set to a service (ex: EventRouteActivator) which implement CanActivate interface.
+* Route's **canActivate ** property can be used for not allowing to access the route. It can be set to a service (ex: EventRouteActivator) which implement CanActivate interface.
 
 ```typescript
 // Service implements CanActivate interface for guarding the route
@@ -134,7 +134,10 @@ export class EventRouteActivator implements CanActivate {
   }
 }
 ```
-
+* Apply to a route
+```typescript
+{path: "events/:id", component: EventDetailsComponent, canActivate: [EventRouteActivator]}
+```
 Route's **CanDeactivate** property is used for not allowing user to move out of the route.
 
 ```typescript
