@@ -17,7 +17,7 @@ The Angular CLI is a tool to initialize, develop, scaffold and maintain Angular 
 
 * Initialize: Create an Angular 2 project: `ng new my-project`  
 * Scaffold: command line tool for generating angular 2 code (such as components, routes, services, ...): `ng generate`  
-* Test application while developing: ng serve  
+* Test application while developing: ng serve -host 0.0.0.0 --disable-host-check -port 4202
 
 [angular-cli](https://cli.angular.io/)  
 [angular-cli documentation](https://github.com/angular/angular-cli/wiki/stories-application-environments)  
