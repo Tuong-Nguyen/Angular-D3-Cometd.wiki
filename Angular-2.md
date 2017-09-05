@@ -11,6 +11,10 @@ Information about Angular 2
 Forms  
 Pipes  
 Routing  
+[Custom Theme with Angular Material 2](Custom-Theme-with-Angular-Material-2)
+Third parties:  
+    [Material-UI-Table](Material-UI-Table)
+
 
 ## angular-cli
 The Angular CLI is a tool to initialize, develop, scaffold and maintain Angular applications:  
