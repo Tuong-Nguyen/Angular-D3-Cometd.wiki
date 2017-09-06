@@ -1,5 +1,7 @@
 # Resolver
-Interface that class can implement to be a **data provider**.
+* Interface that class can implement to be a **data provider**.
+* Resolver will add `data` to the route so that the component will get data from route instead of service.
+   * Resolver depends on service
 ## How To Use
 * Create a service that fetch data from server.
 ```typescript
@@ -71,4 +73,14 @@ export const teamRouting = RouterModule.forChild([
   providers: [ TeamResolver ]
 })
 export class TeamModule { }
+```
+* Get data from the route
+```typescript
+class TeamComponent implements OnInit {
+   private team: Team;
+   constructor(private route: ActivatedRoute) {}
+   ngOnInit() {
+      this.team = this.route.data;
+   }
+}
 ```
