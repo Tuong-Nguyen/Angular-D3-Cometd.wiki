@@ -103,9 +103,15 @@ export class CoreStoreModule {};
 constructor(private youtubeVideosActions: YoutubeVideosActions,
             private store: Store<EchoesState>) {}
 ```
-* Get state
+* Get state, `select` function of store returns an **observable**
 ```typescript
-this.store.select(state => state.videos);
+videos$ = this.store.select(state => state.videos);
+```
+* Use `async` pipe to transform the observable in template
+```typescript
+<div *ngFor="let playlist of playlists$ | async">
+ {{ // ... }}
+</div>
 ```
 * Dispatch an action
 ```typescript
