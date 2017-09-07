@@ -75,7 +75,7 @@ _Usage_:
 - fixture.detectChanges: update view according to state.
 - nativeElement: DOM object
 
-_Note_: Life cycle hooks (ngOnInit, ...) must be called explicitly in test. Angular TestBed does not call them.
+_Note_: Life cycle hooks (ngOnInit, ...) must be called explicitly in test. Angular TestBed does not call them. The first call of fixture.detectChanges() also calls ngOnInit. Therefore, one practice is to call fixture.detectChanges right after creating the component in beforeEach. 
 
 ### Asynchronous testing
 #### Async method and whenStable
