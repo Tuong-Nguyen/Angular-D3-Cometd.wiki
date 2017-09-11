@@ -15,8 +15,8 @@
 ```
 npm install ngrx/store ngrx/core --save-dev
 ```
-## Create Action creator, Action Reducer
-### Action creator
+## Create Action, Reducer
+### Action
 * Implement `Action` interface
 * If action has data, override constructor with `payload` parameter
 ```typescript
@@ -36,7 +36,7 @@ export class LoadSuccess implements Action {
   constructor(public payload: Widget[]) {}
 }
 ```
-### Action Reducer
+### Reducer
 * Define a state interface for each feature's reducers and it's initial value
 ```typescript
 export interface State {
