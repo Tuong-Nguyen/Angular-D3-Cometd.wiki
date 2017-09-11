@@ -41,3 +41,27 @@ import * as widgetManagement from '../actions/widgets';
         .catch(error => of(new widgetManagement.LoadFail(error)))
     );
 ```
+# Selectors
+* Getter function to fetch a slice of store
+## `createFeatureSelector`
+It returns a typed selector function for a feature slice of state.
+```typescript
+export interface WidgetsState {
+  widgets: fromWidgets.State;
+}
+
+export interface State extends fromRoot.State {
+  'widgets': fromWidgets.State; //
+}
+
+export const getWidgetsState = createFeatureSelector<WidgetsState>('widgets');
+```
+## `createSelector`
+Returns a callback function for selecting a slice of state.
+```typescript
+export const getWidgets = createSelector(
+  getWidgetsState, // createFeatureSelector<WidgetsState>('widgets');
+  (state: WidgetsState) => state.widgets.items
+);
+
+```
