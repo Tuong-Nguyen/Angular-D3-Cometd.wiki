@@ -51,7 +51,7 @@ export interface WidgetsState {
 }
 
 export interface State extends fromRoot.State {
-  'widgets': fromWidgets.State; //
+  'widgets': WidgetsState;
 }
 
 export const getWidgetsState = createFeatureSelector<WidgetsState>('widgets');
