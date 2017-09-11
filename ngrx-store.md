@@ -93,7 +93,7 @@ export interface WidgetsState {
 }
 
 export interface State extends fromRoot.State {
-  'widgets': fromWidgets.State;
+  widgets: WidgetsState;
 }
 ```
 * Reducers for module
