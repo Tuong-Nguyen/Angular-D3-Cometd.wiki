@@ -145,3 +145,5 @@ import * as widgets from '../actions/widgets';
 // ...
 this.store.dispatch(new widgets.Load());
 ```
+## Effects & Selectors
+https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/ngrx-store-Effects-&-Selectors
