@@ -8,112 +8,140 @@
 * Action: similar as action in Redux. It is object composed of `type` and `payload` (optional)
 # Usages
 * Install ngrx/store
-* Define Main Store Module
 * Create Action creator, Action Reducer
-* Connect Reducer to the Store
-* Connect Reducer to the Component
+* Connect Store to Module
+* Connect Store to Component
 ## Install
 ```
 npm install ngrx/store ngrx/core --save-dev
 ```
-## Define Main Store
-* Define app state
-```typescript
-export interface AppState {
-}
-```
-* Define actions (creator)
-```typescript
-const actions = [
-];
-```
-* Define reducers
-```typescript
-const reducers = { };
-```
 ## Create Action creator, Action Reducer
 ### Action creator
-* Decorate with `@Injectable()` to make action creators as service
-* Each action creator method returns an Action object
+* Implement `Action` interface
+* If action has data, override constructor with `payload` parameter
 ```typescript
-import { Injectable } from '@angular/core';
-import { Action } from '@ngrx/store';
-@Injectable()
-export class YoutubeVideosActions {
-  static ADD = '[YoutubeVideos] ADD_VIDEOS';
-  static RESET = '[YoutubeVideos] RESET';
-  addVideo(videos: GoogleApiYouTubeVideoResource[]): Action {
-    return {
-      type: YoutubeVideosActions.ADD,
-      payload: videos
-    };
-  }
-  reset(): Action {
-    return {
-      type: YoutubeVideosActions.RESET
-    };
-  }
+export const LOAD = '[WidgetManagement] Load';
+export const LOAD_SUCCESS = '[WidgetManagement] Load Success';
+
+/**
+ * Load Collection Actions
+ */
+export class Load implements Action {
+  readonly type = LOAD;
+}
+
+export class LoadSuccess implements Action {
+  readonly type = LOAD_SUCCESS;
+
+  constructor(public payload: Widget[]) {}
 }
 ```
 ### Action Reducer
-* A function returns `ActionReducer<T>` : `T` is model class or interface
-* State is **not mutate** directly, returns a new state.
+* Define a state interface for each feature's reducers and it's initial value
 ```typescript
-import { ActionReducer, Action } from '@ngrx/store';
-import { YoutubeVideosActions } from './youtube-videos.actions';
-export interface EchoesVideos {};
-export function videos (state: EchoesVideos = [], action: Action): ActionReducer<EchoesVideos> {
-  switch (action.type) {
-    case YoutubeVideosActions.ADD:
-      return [...state, ...action.payload];
-    case YoutubeVideosActions.RESET:
-      return [];
-    default:
-      return state;
-  }
+export interface State {
+  loading: boolean;
+  loaded: boolean;
+  items: Widget[];
+}
+
+export const initialState: State = {
+  loading: false,
+  loaded: false,
+  items: []
 };
 ```
-> NOTE: Unit test reducer?
-## Connect Reducer to Store
+* A function has a **state** and an **action** as inputs. State is **not mutate** directly, returns a new state.
 ```typescript
-// Update app state, action creators, action reducers
-export interface AppState {
-  videos: EchoesVideos;
-}
-const actions = [
-  YoutubeVideosActions
-];
-const reducers = { videos };
+export function reducer(
+  state = initialState,
+  action: WidgetManagementActions.Actions
+): State {
+  switch (action.type) {
+    case WidgetManagementActions.LOAD: {
+      return Object.assign({}, state, {
+        loading: true,
+      });
+    }
 
-// Define Store Module
+    case WidgetManagementActions.LOAD_SUCCESS: {
+      const widgets = action.payload;
+
+      return {
+        loaded: true,
+        loading: false,
+        items: widgets,
+      };
+    }
+
+    default: {
+      return state;
+    }
+  }
+}
+```
+> NOTE: Unit test reducer?
+#### Many reducers in a module?
+* Define module's state that combines reducers
+* Map module's state as a property of root's state
+```typescript
+import * as fromWidgets from './widgets';
+import * as fromRoot from '../../reducers';
+
+export interface WidgetsState {
+  widgets: fromWidgets.State;
+}
+
+export interface State extends fromRoot.State {
+  'widgets': fromWidgets.State;
+}
+```
+* Reducers for module
+```typescript
+export const reducers = {
+  widgets: fromWidgets.reducer
+};
+
+```
+## Connect To Module
+* Connect to root module
+```typescript
 @NgModule({
   imports: [
-    StoreModule.provideStore(reducers),
+    // ...
+    StoreModule.forRoot(reducers),
   ],
-  declarations: [],
-  exports: [],
-  providers: [ ...actions ]
+  // ...
 })
-export class CoreStoreModule {};
 ```
-## Connect Reducer to Component
+
+* Connect to feature module
+```typescript
+@NgModule({
+  imports: [
+    // ...
+    StoreModule.forFeature('widgets', reducers),
+  ],
+  // ...
+})
+```
+## Connect to Component
 * Inject action creator and store through component's constructor
    * `Store` imported from `'ngrx/store'`
 ```typescript
-constructor(private youtubeVideosActions: YoutubeVideosActions,
-            private store: Store<EchoesState>) {}
+constructor(private store: Store<fromWidgets.State>) {}
 ```
 * Get state, `select` function of store returns an **observable**
 ```typescript
-videos$ = this.store.select(state => state.videos);
+this.widgets$ = store.select(fromWidgets.getWidgets);
 ```
 * Use `async` pipe to transform the observable in template
 ```typescript
-<div *ngFor="let playlist of playlists$ | async">
- {{ // ... }}
-</div>
+ <h4>Total Widgets: {{(widgets$ | async)?.length}}</h4>
 ```
 * Dispatch an action
 ```typescript
-this.store.dispatch(this.youtubeVideosActions.addVideos(YoutubeMediaItemsMock));
+import * as widgets from '../actions/widgets';
+// ...
+this.store.dispatch(new widgets.Load());
 ```
