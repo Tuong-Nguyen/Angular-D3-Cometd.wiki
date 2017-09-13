@@ -9,7 +9,7 @@ Information about Angular 2
 [Component](Angular-2---Component)  
 &nbsp;&nbsp;&nbsp;[Template](Angular-2---Template)  
 Forms  
-Pipes  
+[Pipes](Pipes)
 Routing  
 [Custom Theme with Angular Material 2](Custom-Theme-with-Angular-Material-2)  
 Third parties:   
