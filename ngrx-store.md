@@ -37,7 +37,7 @@ export class LoadSuccess implements Action {
 }
 ```
 ### Reducer
-* Define a state interface for each feature's reducers and it's initial value
+* Define a state interface for each feature's reducers and it's initial value ([Shape of State](ngrx---Shape-of-State)
 ```typescript
 export interface State {
   loading: boolean;
