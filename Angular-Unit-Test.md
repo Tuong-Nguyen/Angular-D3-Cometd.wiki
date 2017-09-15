@@ -129,8 +129,18 @@ _Note_: fakeAsync has drawbacks; ex: cannot track XHR requests.
 #### Field errors
 #### Form validity
 #### Form submission
-
-
+### Nested component testing
+#### Problem
+Testing component depends on other components and its service that we don't want to test
+#### Solution
+* Declare what we want to test and its directly dependencies
+* Tells the compiler not to error on unknown elements and attributes
+```typescript
+TestBed.configureTestingModule({
+      // ...
+      schemas: [NO_ERRORS_SCHEMA]
+    })
+```
 
 [Unit Test - Codecraft](https://codecraft.tv/courses/angular/unit-testing/overview/)  
 [Testing - Angular](https://angular.io/guide/testing)
