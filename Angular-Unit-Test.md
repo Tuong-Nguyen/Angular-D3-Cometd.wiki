@@ -115,7 +115,18 @@ it('Button label via fakeAsync() and tick()', fakeAsync(() => {
 fakeAsync executes code in fake async test zone. tick() blocks execution and wait until asynchronous activities complete.
 
 _Note_: fakeAsync has drawbacks; ex: cannot track XHR requests.
-
+### Nested component testing
+#### Problem
+Testing component depends on other components and its service that we don't want to test
+#### Solution
+* Declare what we want to test and its directly dependencies
+* Tells the compiler not to error on unknown elements and attributes
+```typescript
+TestBed.configureTestingModule({
+      // ...
+      schemas: [NO_ERRORS_SCHEMA]
+    })
+```
 ## Unit Test Guidelines
 ### Component
 #### @Input
@@ -129,18 +140,6 @@ _Note_: fakeAsync has drawbacks; ex: cannot track XHR requests.
 #### Field errors
 #### Form validity
 #### Form submission
-### Nested component testing
-#### Problem
-Testing component depends on other components and its service that we don't want to test
-#### Solution
-* Declare what we want to test and its directly dependencies
-* Tells the compiler not to error on unknown elements and attributes
-```typescript
-TestBed.configureTestingModule({
-      // ...
-      schemas: [NO_ERRORS_SCHEMA]
-    })
-```
 
 [Unit Test - Codecraft](https://codecraft.tv/courses/angular/unit-testing/overview/)  
 [Testing - Angular](https://angular.io/guide/testing)
