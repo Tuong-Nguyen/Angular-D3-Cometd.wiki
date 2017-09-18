@@ -8,4 +8,5 @@
 * Playground: Module for presentational components.
 * Playground: configure host-component. (https://github.com/Tuong-Nguyen/Angular-D3-Cometd/wiki/Angular-Playground)
 * Unit Test component: import module instead of sub-modules
+* Unit Test component: Mock object - instead of defining a MockClass, use: jasmine.createSpyObject('name', ['array', 'method']
     
