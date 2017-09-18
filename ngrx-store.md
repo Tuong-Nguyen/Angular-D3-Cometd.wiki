@@ -136,7 +136,7 @@ constructor(private store: Store<fromWidgets.State>) {}
 ```typescript
 this.widgets$ = store.select(fromWidgets.getWidgets);
 ```
-* Use `async` pipe to transform the observable in template
+* Use `async` [pipe](https://angular.io/guide/pipes) to transform the observable in template
 ```typescript
  <h4>Total Widgets: {{(widgets$ | async)?.length}}</h4>
 ```
