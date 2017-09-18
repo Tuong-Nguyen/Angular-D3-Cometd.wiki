@@ -1,3 +1,4 @@
+![workflow](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/ngrx-store.png)
 # Concepts
 * Store
    * `Rx.Observable`
