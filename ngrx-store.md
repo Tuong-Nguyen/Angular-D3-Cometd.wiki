@@ -14,7 +14,8 @@
 * Connect Store to Component
 ## Install
 ```
-npm install ngrx/store ngrx/core --save-dev
+npm install @ngrx/store @ngrx/effects @ngrx/router-store --save
+
 ```
 ## Create Action, Reducer
 ### Action
