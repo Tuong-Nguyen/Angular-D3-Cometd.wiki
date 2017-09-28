@@ -1,0 +1,2 @@
+### Testing rules (updated)
+* No need to test the connection between container and presentational component, ex: container pass widget as input of presentational component and we expect the presentational component has that widget as input.
