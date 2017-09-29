@@ -22,3 +22,41 @@ export default sandboxOf(PageHeaderComponent, {
 * **Issue:** slice of state is undefined when navigate to other page
 * **Root cause:** Do not return old state in case the action is not defined
 * **Solution:** Reducer must have default case which returns the old state.
+
+### Using async pipe
+Async pipe is used with Observable or Promise. When Observable has not emitted yet (or Promise has not returned yet), async pipe returns `null`. Otherwise, it returns the emitted object.  
+Following expression can be used for getting a property of returned object: `(observable$ | async)?.id || ''`. It returns:  
+- id of emitted object
+- '' if object has not emitted yet. (default value)
+
+```html
+<app-header
+            [userName]="(loginInformation$ | async)?.displayName || ''"
+            [currentLocation]="currentLocation"
+            [routerList]="routerList"
+            (logout)="logoutUser($event)">
+</app-header>
+```
+
+### Testing with async pipe
+To ensure the component receive correct value when Observable emits data. We can use Subject class as the input Observable (then we can use subject.next() to emit data).  
+In the test, we must use `fixture.autoDetectChanges(true)` so that the component can receive the correct data.
+
+```typescript
+it('should update userName of HeaderContainerComponent when loginInformation is changed', () => {
+      // Auto detect changes: enabled
+      fixture.autoDetectChanges(true);
+
+      component = fixture.componentInstance;
+      const fixtureHeaderComponent = fixture.debugElement.query(By.directive(HeaderComponent));
+      const headerComponent = fixtureHeaderComponent.componentInstance;
+
+      expect(headerComponent.userName).toBe(null);
+
+      // emit new item
+      loginInformationSubject.next({id: '10', displayName: 'User Info'});
+      fixture.detectChanges();
+
+      expect(headerComponent.userName).toBe('User Info');
+    });
+```
