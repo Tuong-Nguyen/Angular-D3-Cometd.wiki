@@ -18,3 +18,6 @@ export default sandboxOf(PageHeaderComponent, {
   template: `<app-page-header [pageTitle]="'Songoku'">`,
 });
 ```
+### State is undefined when navigate to other page
+* **Issue:** slice of state is undefined when navigate to other page
+* **Root cause:** Do not return old state in case the action is not defined
