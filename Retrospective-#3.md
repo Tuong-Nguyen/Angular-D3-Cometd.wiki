@@ -21,3 +21,4 @@ export default sandboxOf(PageHeaderComponent, {
 ### State is undefined when navigate to other page
 * **Issue:** slice of state is undefined when navigate to other page
 * **Root cause:** Do not return old state in case the action is not defined
+* **Solution:** Reducer must have default case which returns the old state.
