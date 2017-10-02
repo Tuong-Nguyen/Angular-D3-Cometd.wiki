@@ -60,3 +60,7 @@ it('should update userName of HeaderContainerComponent when loginInformation is 
       expect(headerComponent.userName).toBe('User Info');
     });
 ```
+
+### ngrx/store: Current State
+Store is an BehaviorSubject (ie: it is also a Observable and Observer and when it is subscribed, it emits the last emitted items to the observer).  
+When a component subscribes to Store, it will receive the current State.
