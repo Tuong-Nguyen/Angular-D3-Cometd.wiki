@@ -64,3 +64,27 @@ it('should update userName of HeaderContainerComponent when loginInformation is 
 ### ngrx/store: Current State
 Store is an BehaviorSubject (ie: it is also a Observable and Observer and when it is subscribed, it emits the last emitted items to the observer).  
 When a component subscribes to Store, it will receive the current State.
+
+### Effect testing
+* **Fact:** Have to define mock class `TestActions` 
+* **Update:** use `provideMockAction` from `@ngrx/store/testing`
+```typescript
+ // ...
+ let actions: Observable<any>;
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      providers: [
+        MyEffects,
+        provideMockActions(() => actions),
+        // other providers
+      ],
+    });
+    // ...
+  });
+
+  it('should work', () => {
+    actions = hot('--a-', { a: SomeAction });
+    // ...
+  });
+```
