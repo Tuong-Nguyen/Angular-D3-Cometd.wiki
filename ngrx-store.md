@@ -137,6 +137,9 @@ constructor(private store: Store<fromWidgets.State>) {}
 ```typescript
 this.widgets$ = store.select(fromWidgets.getWidgets);
 ```
+Store is an BehaviorSubject (ie: it is also a Observable and Observer and when it is subscribed, it emits the last emitted items to the observer).  
+When a component subscribes to Store, it will receive the current State.
+
 * Use `async` [pipe](https://angular.io/guide/pipes) to transform the observable in template
 ```typescript
  <h4>Total Widgets: {{(widgets$ | async)?.length}}</h4>
