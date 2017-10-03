@@ -41,6 +41,31 @@ import * as widgetManagement from '../actions/widgets';
         .catch(error => of(new widgetManagement.LoadFail(error)))
     );
 ```
+
+### Test Effect
+`provideMockAction` method from `@ngrx/store/testing`
+
+```typescript
+ // ...
+ let actions: Observable<any>;
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      providers: [
+        MyEffects,
+        provideMockActions(() => actions),
+        // other providers
+      ],
+    });
+    // ...
+  });
+
+  it('should work', () => {
+    actions = hot('--a-', { a: SomeAction });
+    // ...
+  });
+```
+
 # Selectors
 * Getter function to fetch a slice of store
 ## `createFeatureSelector`
