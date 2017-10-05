@@ -88,3 +88,6 @@ When a component subscribes to Store, it will receive the current State.
     // ...
   });
 ```
+
+### RxJS Testing
+Jasmine Marble can be used for testing operators and combination of operators. (Link)[RxJS-Testing-&-Experimental]
