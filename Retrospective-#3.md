@@ -91,3 +91,13 @@ When a component subscribes to Store, it will receive the current State.
 
 ### RxJS Testing
 Jasmine Marble can be used for testing operators and combination of operators. (Link)[RxJS-Testing-&-Experimental]
+
+### Lodash
+Lodash is a library which is great for:  
+- Iterating arrays, objects, & strings
+- Manipulating & testing values
+- Creating composite functions
+
+It is currently integrated into the project. Therefore, when you have to do somethings above, please consider to use Lodash before implementing it yourself. There may be function in Lodash or it can be done easily using Lodash functions.  
+
+[Documentation](https://lodash.com/docs/4.17.4)
