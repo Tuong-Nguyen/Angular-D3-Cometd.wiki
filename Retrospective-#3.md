@@ -101,3 +101,11 @@ Lodash is a library which is great for:
 It is currently integrated into the project. Therefore, when you have to do somethings above, please consider to use Lodash before implementing it yourself. There may be function in Lodash or it can be done easily using Lodash functions.  
 
 [Documentation](https://lodash.com/docs/4.17.4)
+
+### ngrx/effect
+switchMap vs. flatMap: Please be careful with switchMap, as soon as the second item is emitted, previous Observables are ignore. It is suitable for READ but flatMap is suitable for ADD - DELETE - UPDATE
+
+Reference:  
+http://reactivex.io/documentation/operators/flatmap.html  
+http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method-switchMap  
+
