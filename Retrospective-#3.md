@@ -109,3 +109,69 @@ Reference:
 http://reactivex.io/documentation/operators/flatmap.html  
 http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method-switchMap  
 
+### rxjs Unsubscribe
+Remember to unsubscribe Observable to avoid memory leak.
+* Async Pipe: it automatically unsubscribes when the component is destroyed.
+* Component: ngOnDestroy is where we should unsubscribe the observable
+#### How to unsubscribe:
+* Use subscription
+```typescript
+getUser(id: string) {
+  const subscription = this.userService.get(id)
+    .subscribe(user => {
+      this.user = user;
+    });
+  this.subscription.add(subscription);
+}
+
+ngOnDestroy() {
+  this.subscription.unsubscribe();
+}
+```
+* Use takeWhile
+```typescript
+export class MyComponent implements OnDestroy, OnInit {
+
+  public user: User;
+  private alive: boolean = true;
+
+  public ngOnInit() {
+    this.userService.authenticate(email, password)
+      .takeWhile(() => this.alive)
+      .subscribe(user => {
+        this.user = user;
+      });
+  }
+
+  public ngOnDestroy() {
+    this.alive = false;
+  }
+}
+```
+
+* Use takeUntil
+```typescript
+import "rxjs/add/operator/takeUntil";
+import { Subject } from "rxjs/Subject";
+
+export class MyComponent implements OnDestroy, OnInit {
+
+  public user: User;
+  private unsubscribe: Subject<void> = new Subject(void);
+
+  public ngOnInit() {
+    this.userService.authenticate(email, password)
+      .takeUntil(this.unsubscribe)
+      .subscribe(user => {
+        this.user = user;
+      });
+  }
+
+  public ngOnDestroy() {
+    this.unsubscribe.next();
+    this.unsubscribe.complete();
+  }
+}
+```
+
+Reference: http://brianflove.com/2016/12/11/anguar-2-unsubscribe-observables/
