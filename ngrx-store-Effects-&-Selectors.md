@@ -67,6 +67,8 @@ import * as widgetManagement from '../actions/widgets';
 ```
 
 # Selectors
+Selector is used for watching a piece of data in store. It is an Observable and only emit items when the new item is different from the previous one (shallow compare)
+
 * Getter function to fetch a slice of store
 ## `createFeatureSelector`
 It returns a typed selector function for a feature slice of state.
