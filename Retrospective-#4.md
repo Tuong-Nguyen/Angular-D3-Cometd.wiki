@@ -22,5 +22,5 @@ const concatMap = source.concatMap(() => child);
 expect(concatMap).toBeObservable(expected);
 ```
 This test fails, the output is `'--bbbbb------'`. The reason is that the child never complete so that concatMap waits forever.  
-The fix is `const child = cold(   '-bbbbb|');`
+The fix is `const child = cold(   '-bbbb(b|)');`
 
