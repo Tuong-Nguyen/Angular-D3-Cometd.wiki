@@ -23,4 +23,42 @@ expect(concatMap).toBeObservable(expected);
 ```
 This test fails, the output is `'--bbbbb------'`. The reason is that the child never complete so that concatMap waits forever.  
 The fix is `const child = cold(   '-bbbb(b|)');`
+# `ExpressionChangedAfterItHasBeenCheckedError` error
+## Change detection
+### View State
+* FirstCheck
+* ChecksEnabled
+* Errored
+* Destroyed
+> `!ChecksEnabled || Errored || Destroyed` => Change detection is skipped.   
 
+> By default, all views are initialized with `ChecksEnabled` unless `ChangeDetectionStrategy.OnPush` is used.  
+
+> If a component is set `ChangeDetectionStrategy.OnPush`, it has only initial change detection runs, it does not depend on any input, no more change detection runs will occur.
+### Change detection operations
+#### Updating input properties on the child components
+#### Updating DOM elements of the current component
+### Lifecycle hooks with components hierarchy
+![Change detection](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/angular2/Angular%20change%20detection.png)
+
+Components hierarchy: `A > B > C`
+```
+A: AfterContentInit
+A: AfterContentChecked
+A: Update bindings
+    B: AfterContentInit
+    B: AfterContentChecked
+    B: Update bindings
+        C: AfterContentInit
+        C: AfterContentChecked
+        C: Update bindings
+        C: AfterViewInit
+        C: AfterViewChecked
+    B: AfterViewInit
+    B: AfterViewChecked
+A: AfterViewInit
+A: AfterViewChecked
+```
+Ref: https://blog.angularindepth.com/everything-you-need-to-know-about-change-detection-in-angular-8006c51d206f
+
+Ref: https://blog.angularindepth.com/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error-e3fd9ce7dbb4
