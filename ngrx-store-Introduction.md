@@ -18,6 +18,7 @@ npm install @ngrx/store @ngrx/effects @ngrx/router-store --save
 
 ```
 ## Create Action, Reducer
+[Reference](https://github.com/ngrx/platform/blob/master/docs/store/api.md)  
 ### Action
 * Implement `Action` interface
 * If action has data, override constructor with `payload` parameter
