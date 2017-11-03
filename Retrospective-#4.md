@@ -28,6 +28,8 @@ This will inform Angular that our component only depends on its inputs and that 
 * `ChangeDetectionStrategy.Default`: any changes of inputs, ex: instance, properties input change => change detection runs
 * `ChangeDetectionStrategy.OnPush`: instance of inputs change only => change detection runs
 
+[Live Demo](http://plnkr.co/edit/yjr8R6LhWpOKcGnAwYNS?p=preview)
+
 # `ExpressionChangedAfterItHasBeenCheckedError` error
 ## Change detection
 ### View State
