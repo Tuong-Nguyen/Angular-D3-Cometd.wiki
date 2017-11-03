@@ -60,5 +60,12 @@ A: AfterViewInit
 A: AfterViewChecked
 ```
 Ref: https://blog.angularindepth.com/everything-you-need-to-know-about-change-detection-in-angular-8006c51d206f
-
-Ref: https://blog.angularindepth.com/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error-e3fd9ce7dbb4
+### Causes of Error
+#### Synchronous event broadcasting
+The application is designed to have a *child component emitting an event* and a *parent component listening to this event*. The event causes some of *parent properties to be updated*. And these properties are used as *input binding for the child component*. This is also an indirect parent property update.
+##### Solution
+Make event emitter sent event **asynchronously**. By default, the parameter of constructor is **false** and it's synchronous
+```typescript
+@Output() onBrush = new EventEmitter<Brush>(true);
+```
+**Read more:** https://blog.angularindepth.com/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error-e3fd9ce7dbb4
