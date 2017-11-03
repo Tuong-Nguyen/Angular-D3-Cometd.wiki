@@ -23,6 +23,11 @@ expect(concatMap).toBeObservable(expected);
 ```
 This test fails, the output is `'--bbbbb------'`. The reason is that the child never complete so that concatMap waits forever.  
 The fix is `const child = cold(   '-bbbb(b|)');`
+# `ChangeDetectionStrategy.OnPush`
+This will inform Angular that our component only depends on its inputs and that any object that is passed to it should be considered immutable.
+* `ChangeDetectionStrategy.Default`: any changes of inputs, ex: instance, properties input change => change detection runs
+* `ChangeDetectionStrategy.OnPush`: instance of inputs change only => change detection runs
+
 # `ExpressionChangedAfterItHasBeenCheckedError` error
 ## Change detection
 ### View State
