@@ -82,14 +82,17 @@ ngrx-store-freeze is a meta-reducer that prevents state from being mutated.
 When state is modified, an exception will be thrown and state will be interrupted.
 
 **Install:**
+
 `npm i --save-dev ngrx-store-freeze`
 
-Apply:
+**Apply:**
+
 ```javascript
 export const metaReducers: MetaReducer<State>[] = !environment.production
   ? [logger, storeFreeze]
   : [];
 ```
+
 This is not recommended in production, as it uses Object.freeze, which is not supported by all browsers.
 
 
