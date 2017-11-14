@@ -22,15 +22,13 @@
 * **App state**: data that is specific to the application's behavior (such as "Todo #5 is currently selected", or "there is a request in progress to fetch Todos")
 * **UI state**: data that represents how the UI is currently displayed (such as "The EditTodo modal dialog is currently open")
 # State Shape pattern
-```jsx
+```json
 {
-    domainData1 : {},
-    domainData2 : {},
-    appState1 : {},
-    appState2 : {},
-    ui : {
-        uiState1 : {},
-        uiState2 : {},
+    domainData: {},
+    featureState1: {},
+    featureState2: {
+      appState: {}
+      uiState2: {}
     }
 }
 ```
