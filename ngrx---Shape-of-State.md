@@ -22,7 +22,7 @@
 * **App state**: data that is specific to the application's behavior (such as "Todo #5 is currently selected", or "there is a request in progress to fetch Todos")
 * **UI state**: data that represents how the UI is currently displayed (such as "The EditTodo modal dialog is currently open")
 # State Shape pattern
-```json
+```jrx
 {
     domainData: {},
     featureState1: {},
@@ -32,3 +32,9 @@
     }
 }
 ```
+
+![Slices of State and Container's View Model](https://github.com/Tuong-Nguyen/Angular-D3-Cometd/blob/master/wiki_images/Slices%20of%20State%20and%20Container's%20View%20Model.JPG)
+
+- Domain Data is stored in `normalized`
+- Application State and UI State are stored in 'featureState'
+- Container component gets data by combining data from different slices of state. For example, get current widget information: createSelector function is used with select functions (for selecting data from each slice of state) and a project function (for merging data into View Model).
