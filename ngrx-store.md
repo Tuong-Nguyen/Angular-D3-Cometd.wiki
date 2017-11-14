@@ -1,4 +1,5 @@
 [ngrx-store Introduction](ngrx-store-Introduction)  
+[Shape of State](ngrx---Shape-of-State)  
 [@ngrx-store-normalized State Shape](@ngrx-store-normalized-State-Shape)  
 [ngrx-store-Effects & Selectors](ngrx-store-Effects-&-Selectors)  
 [ngrx-store MVC](ngrx-store-MVC)  
