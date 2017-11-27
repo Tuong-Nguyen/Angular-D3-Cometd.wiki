@@ -164,7 +164,7 @@ action.payload.result[0].dashboards.forEach(dashboardId => {
 We have 3 ways delete a tab of a dashboard:
 * After delete a tab successfully, make another request to get dashboard from server and update the entire entity state after that. This is the simplest approach, but making another request to server and re-update entire entity state is not good for performance and UX
 * Manually delete a tab, and delete it's id in the tab ids list of all the dashboards contain it. This method make our reducer complicated and can take a lot of effort to implements it because it look like we have to write a ORM database from scratch
-* When delete a tab, change its status to `DELETED`, and in the selector, we filter out deleted tab by checking its status. This will solve all the problems introduced by two approaches above.
+* **Prefered** When delete a tab, change its status to `DELETED`, and in the selector, we filter out deleted tab by checking its status. This will solve all the problems introduced by two approaches above.
 ```js
 const newState = {
   ...state,
@@ -182,3 +182,6 @@ const newState = {
 * https://stackoverflow.com/questions/33727506/redux-normalizr-detached-deleted-operation
 # Test reducer:
 We need to ensure that the slice of state do not change if there are no updates on that state. For example, with entities state, when a tab is added to a dashboard, only state associated with this tab change (dashboards, tabs, placeholders), widgets state should not be changed 
+# Usage 
+- For basic data (ex: Dashboard, Widget, ...), create selectors which get data from `entities` state.
+- For relational data (merged data, ex: placeHolders), create selector which get from selectors of basic data.
